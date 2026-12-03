@@ -1,0 +1,4 @@
+PASS L01: live Apple catalog request through the new backend tags a seeded Last Time / Shungu, Liv.e entry as Hip-hop, labeled Apple catalog estimate, without Spotify reconnection.
+PASS L02: live-source genre, provenance and map marker persist after reload.
+PASS L03: simulated old backend returns actionable restart instructions; no uncaught exceptions.
+The collection was seeded in an isolated profile. L01–L02 used a real public Apple catalog response. No actual Spotify token or user browser storage was accessed; the other 23 user songs remain unverified.

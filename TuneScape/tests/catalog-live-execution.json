@@ -1,0 +1,203 @@
+{
+  "timestamp": "2026-12-02T22:10:28.699Z",
+  "source": "Apple iTunes Search, US",
+  "note": "Title/artist matching only for this sample; Spotify durations unavailable. Live search evidence, not audio validation or full user-playlist coverage.",
+  "rows": [
+    {
+      "artist": "Shungu, Liv.e",
+      "title": "Last Time",
+      "status": "matched",
+      "tags": [
+        "Alternative Rap"
+      ],
+      "candidateCount": 1,
+      "references": [
+        "https://music.apple.com/us/album/last-time/1843673558?i=1843673941&uo=4"
+      ]
+    },
+    {
+      "artist": "Massive Attack",
+      "title": "Teardrop",
+      "status": "matched",
+      "tags": [
+        "Electronic"
+      ],
+      "candidateCount": 4,
+      "references": [
+        "https://music.apple.com/us/album/teardrop/724466069?i=724466700&uo=4",
+        "https://music.apple.com/us/album/teardrop/816331899?i=816332163&uo=4",
+        "https://music.apple.com/us/album/teardrop/724338637?i=724339179&uo=4",
+        "https://music.apple.com/us/album/teardrop/724350364?i=724350661&uo=4"
+      ]
+    },
+    {
+      "artist": "Nujabes",
+      "title": "Feather",
+      "status": "no-match",
+      "tags": [],
+      "candidateCount": 0,
+      "references": []
+    },
+    {
+      "artist": "Radiohead",
+      "title": "Everything in Its Right Place",
+      "status": "unsupported",
+      "tags": [
+        "Alternative"
+      ],
+      "candidateCount": 2,
+      "references": [
+        "https://music.apple.com/us/album/everything-in-its-right-place/1097862870?i=1097863108&uo=4",
+        "https://music.apple.com/us/album/everything-in-its-right-place/1581785974?i=1581786337&uo=4"
+      ]
+    },
+    {
+      "artist": "Mos Def",
+      "title": "Mathematics",
+      "status": "no-match",
+      "tags": [],
+      "candidateCount": 0,
+      "references": []
+    },
+    {
+      "artist": "Daft Punk",
+      "title": "Digital Love",
+      "status": "ambiguous",
+      "tags": [
+        "Dance",
+        "Electronica"
+      ],
+      "candidateCount": 4,
+      "references": [
+        "https://music.apple.com/us/album/digital-love/697194953?i=697195633&uo=4",
+        "https://music.apple.com/us/album/digital-love/696393470?i=696394688&uo=4",
+        "https://music.apple.com/us/album/digital-love/703078650?i=703080330&uo=4",
+        "https://music.apple.com/us/album/digital-love/696393470?i=696394488&uo=4"
+      ]
+    },
+    {
+      "artist": "Lianne La Havas",
+      "title": "Green & Gold",
+      "status": "matched",
+      "tags": [
+        "R&B/Soul"
+      ],
+      "candidateCount": 1,
+      "references": [
+        "https://music.apple.com/us/album/green-gold/986317401?i=986317407&uo=4"
+      ]
+    },
+    {
+      "artist": "Hiatus Kaiyote",
+      "title": "Nakamarra",
+      "status": "matched",
+      "tags": [
+        "R&B/Soul"
+      ],
+      "candidateCount": 1,
+      "references": [
+        "https://music.apple.com/us/album/nakamarra/1692856313?i=1692856324&uo=4"
+      ]
+    },
+    {
+      "artist": "Floating Points",
+      "title": "Silhouettes (I, II & III)",
+      "status": "matched",
+      "tags": [
+        "Electronic"
+      ],
+      "candidateCount": 1,
+      "references": [
+        "https://music.apple.com/us/album/silhouettes-i-ii-iii/1847363657?i=1847363664&uo=4"
+      ]
+    },
+    {
+      "artist": "Madlib",
+      "title": "Road of the Lonely Ones",
+      "status": "ambiguous",
+      "tags": [
+        "Electronic",
+        "Hip-Hop/Rap"
+      ],
+      "candidateCount": 8,
+      "references": [
+        "https://music.apple.com/us/album/road-of-the-lonely-ones/1537642173?i=1537642175&uo=4",
+        "https://music.apple.com/us/album/road-of-the-lonely-ones/1658894876?i=1658895024&uo=4",
+        "https://music.apple.com/us/album/road-of-the-lonely-ones/1537648541?i=1537648548&uo=4",
+        "https://music.apple.com/us/album/road-of-the-lonely-ones/1548810974?i=1548810979&uo=4",
+        "https://music.apple.com/us/album/road-of-the-lonely-ones/1537646651?i=1537646654&uo=4",
+        "https://music.apple.com/us/album/road-of-the-lonely-ones/1658898740?i=1658899178&uo=4",
+        "https://music.apple.com/us/album/road-of-the-lonely-ones/1658895104?i=1658895114&uo=4",
+        "https://music.apple.com/us/album/road-of-the-lonely-ones/1658896579?i=1658896917&uo=4"
+      ]
+    },
+    {
+      "artist": "Miles Davis",
+      "title": "So What",
+      "status": "ambiguous",
+      "tags": [
+        "Jazz",
+        "Soundtrack"
+      ],
+      "candidateCount": 11,
+      "references": [
+        "https://music.apple.com/us/album/so-what/268443092?i=268443097&uo=4",
+        "https://music.apple.com/us/album/so-what/300865074?i=300865220&uo=4",
+        "https://music.apple.com/us/album/so-what/269443984?i=269444259&uo=4",
+        "https://music.apple.com/us/album/so-what/153017599?i=153018181&uo=4",
+        "https://music.apple.com/us/album/so-what/1090197130?i=1090197683&uo=4",
+        "https://music.apple.com/us/album/so-what/1483137268?i=1483137289&uo=4",
+        "https://music.apple.com/us/album/so-what/160760626?i=160760748&uo=4",
+        "https://music.apple.com/us/album/so-what/200009620?i=200020369&uo=4",
+        "https://music.apple.com/us/album/so-what/646198625?i=646199794&uo=4",
+        "https://music.apple.com/us/album/so-what/186304325?i=186308062&uo=4",
+        "https://music.apple.com/us/album/so-what/425426860?i=425427435&uo=4"
+      ]
+    },
+    {
+      "artist": "Fleet Foxes",
+      "title": "Blue Ridge Mountains",
+      "status": "unsupported",
+      "tags": [
+        "Alternative"
+      ],
+      "candidateCount": 2,
+      "references": [
+        "https://music.apple.com/us/album/blue-ridge-mountains/281086394?i=281086446&uo=4",
+        "https://music.apple.com/us/album/blue-ridge-mountains/1434593991?i=1434594221&uo=4"
+      ]
+    },
+    {
+      "artist": "J Dilla",
+      "title": "Time: The Donut of the Heart",
+      "status": "matched",
+      "tags": [
+        "Hip-Hop/Rap"
+      ],
+      "candidateCount": 1,
+      "references": [
+        "https://music.apple.com/us/album/time-the-donut-of-the-heart/108233171?i=108232662&uo=4"
+      ]
+    },
+    {
+      "artist": "Sabrina Carpenter",
+      "title": "Feather",
+      "status": "matched",
+      "tags": [
+        "Pop"
+      ],
+      "candidateCount": 1,
+      "references": [
+        "https://music.apple.com/us/album/feather/1677891658?i=1677892279&uo=4"
+      ]
+    },
+    {
+      "artist": "TuneScape nonexistent artist 91827",
+      "title": "No such recording 91827",
+      "status": "no-match",
+      "tags": [],
+      "candidateCount": 0,
+      "references": []
+    }
+  ]
+}

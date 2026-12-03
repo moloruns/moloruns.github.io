@@ -1,0 +1,5 @@
+PASS ST01: conjunctive fine-style filters work across hip-hop and electronic fixtures, exclude artist estimates on request, preserve marker coordinates, and keep unsupported Highlife visible without inventing a position. Demo discovery lacks fine evidence and says so.
+PASS ST02: corrections override source suggestions even with artist estimates disabled, retain original evidence and broad weights, persist on reload, allow an intentional empty override, and reset to source suggestions.
+PASS ST03: a late genre lookup can update broad metadata without overwriting a song correction made while it was pending.
+PASS ST04: validation keeps invalid edits open, HTML-like labels remain text, JSON export retains corrections, and the filter/editor fit a 390px viewport with Escape dismissal.
+All collections and metadata responses are isolated fixtures. No listening accuracy or new live playlist coverage is claimed. No actual user browser storage was accessed.

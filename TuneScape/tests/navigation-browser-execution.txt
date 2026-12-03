@@ -1,0 +1,7 @@
+PASS N01: real wheel/Ctrl-wheel plus synthetic Safari pinch scale stay on the map, left-drag pans without selecting a discovery or text, map labels disable selection, Reset restores bounds.
+PASS N02: HUD toggles the left sidebar; song and empty-map clicks reopen it, including a redraw during the empty-space press; Two genres keeps its controls above the map; unsaved map songs can be added once from details.
+PASS N03: subgenres use compact 10px halo text without boxed callouts; supported groups retain contour paths. C58 verifies label centers lie on contour vertices.
+PASS N04: explicit Listen supports imported IDs and Hip-hop, Electronic and classical demo recordings, displays performer credits, survives map renders, and stops on request. Unknown non-demo recordings retain search. Spotify iframe network blocked; no audio playback claim.
+PASS N06: legacy saved demos and discovery cards expose Listen without losing annotations; cursor footprint shrinks on zoom, stays centered on a native map click and grows back on Reset.
+PASS N05: mobile drawer starts closed, opens/closes without horizontal overflow and returns focus to HUD; no uncaught app errors.
+Disposable browser, isolated fixtures; no user account or real playback accessed.

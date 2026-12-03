@@ -1,0 +1,1187 @@
+{
+  "distinctMainArtists": 108,
+  "repeatedMainArtists": {
+    "herbie hancock": 2,
+    "radiohead": 2,
+    "nujabes": 2,
+    "fela kuti": 2
+  },
+  "pairCases": [
+    {
+      "mode": "analysis",
+      "axes": [
+        "jazz",
+        "hiphop"
+      ],
+      "point": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "results": [
+        {
+          "id": "demo-012",
+          "title": "Electric Relaxation",
+          "genres": {
+            "hiphop": 0.6,
+            "jazz": 0.4
+          }
+        },
+        {
+          "id": "demo-049",
+          "title": "Feather",
+          "genres": {
+            "hiphop": 0.6,
+            "jazz": 0.4
+          }
+        },
+        {
+          "id": "demo-052",
+          "title": "Rebirth of Slick (Cool Like Dat)",
+          "genres": {
+            "hiphop": 0.6,
+            "jazz": 0.4
+          }
+        },
+        {
+          "id": "demo-053",
+          "title": "Cantaloop (Flip Fantasia)",
+          "genres": {
+            "hiphop": 0.6,
+            "jazz": 0.4
+          }
+        }
+      ]
+    },
+    {
+      "mode": "analysis",
+      "axes": [
+        "jazz",
+        "soul"
+      ],
+      "point": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "results": []
+    },
+    {
+      "mode": "analysis",
+      "axes": [
+        "jazz",
+        "pop"
+      ],
+      "point": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "results": []
+    },
+    {
+      "mode": "analysis",
+      "axes": [
+        "jazz",
+        "rock"
+      ],
+      "point": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "results": []
+    },
+    {
+      "mode": "analysis",
+      "axes": [
+        "jazz",
+        "electronic"
+      ],
+      "point": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "results": []
+    },
+    {
+      "mode": "analysis",
+      "axes": [
+        "jazz",
+        "folk"
+      ],
+      "point": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "results": []
+    },
+    {
+      "mode": "analysis",
+      "axes": [
+        "jazz",
+        "classical"
+      ],
+      "point": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "results": []
+    },
+    {
+      "mode": "analysis",
+      "axes": [
+        "jazz",
+        "funk"
+      ],
+      "point": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "results": [
+        {
+          "id": "demo-108",
+          "title": "Chameleon",
+          "genres": {
+            "funk": 0.6,
+            "jazz": 0.4
+          }
+        }
+      ]
+    },
+    {
+      "mode": "analysis",
+      "axes": [
+        "jazz",
+        "afro"
+      ],
+      "point": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "results": []
+    },
+    {
+      "mode": "analysis",
+      "axes": [
+        "hiphop",
+        "soul"
+      ],
+      "point": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "results": [
+        {
+          "id": "demo-011",
+          "title": "Doo Wop (That Thing)",
+          "genres": {
+            "hiphop": 0.6,
+            "soul": 0.4
+          }
+        }
+      ]
+    },
+    {
+      "mode": "analysis",
+      "axes": [
+        "hiphop",
+        "pop"
+      ],
+      "point": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "results": []
+    },
+    {
+      "mode": "analysis",
+      "axes": [
+        "hiphop",
+        "rock"
+      ],
+      "point": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "results": [
+        {
+          "id": "demo-134",
+          "title": "Feel Good Inc.",
+          "genres": {
+            "rock": 0.6,
+            "hiphop": 0.4
+          }
+        }
+      ]
+    },
+    {
+      "mode": "analysis",
+      "axes": [
+        "hiphop",
+        "electronic"
+      ],
+      "point": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "results": [
+        {
+          "id": "demo-054",
+          "title": "Midnight in a Perfect World",
+          "genres": {
+            "electronic": 0.6,
+            "hiphop": 0.4
+          }
+        },
+        {
+          "id": "demo-085",
+          "title": "Zodiac Shit",
+          "genres": {
+            "electronic": 0.6,
+            "hiphop": 0.4
+          }
+        }
+      ]
+    },
+    {
+      "mode": "analysis",
+      "axes": [
+        "hiphop",
+        "folk"
+      ],
+      "point": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "results": []
+    },
+    {
+      "mode": "analysis",
+      "axes": [
+        "hiphop",
+        "classical"
+      ],
+      "point": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "results": []
+    },
+    {
+      "mode": "analysis",
+      "axes": [
+        "hiphop",
+        "funk"
+      ],
+      "point": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "results": []
+    },
+    {
+      "mode": "analysis",
+      "axes": [
+        "hiphop",
+        "afro"
+      ],
+      "point": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "results": []
+    },
+    {
+      "mode": "analysis",
+      "axes": [
+        "soul",
+        "pop"
+      ],
+      "point": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "results": []
+    },
+    {
+      "mode": "analysis",
+      "axes": [
+        "soul",
+        "rock"
+      ],
+      "point": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "results": []
+    },
+    {
+      "mode": "analysis",
+      "axes": [
+        "soul",
+        "electronic"
+      ],
+      "point": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "results": []
+    },
+    {
+      "mode": "analysis",
+      "axes": [
+        "soul",
+        "folk"
+      ],
+      "point": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "results": []
+    },
+    {
+      "mode": "analysis",
+      "axes": [
+        "soul",
+        "classical"
+      ],
+      "point": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "results": []
+    },
+    {
+      "mode": "analysis",
+      "axes": [
+        "soul",
+        "funk"
+      ],
+      "point": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "results": []
+    },
+    {
+      "mode": "analysis",
+      "axes": [
+        "soul",
+        "afro"
+      ],
+      "point": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "results": []
+    },
+    {
+      "mode": "analysis",
+      "axes": [
+        "pop",
+        "rock"
+      ],
+      "point": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "results": []
+    },
+    {
+      "mode": "analysis",
+      "axes": [
+        "pop",
+        "electronic"
+      ],
+      "point": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "results": [
+        {
+          "id": "demo-023",
+          "title": "Blinding Lights",
+          "genres": {
+            "pop": 0.6,
+            "electronic": 0.4
+          }
+        },
+        {
+          "id": "demo-064",
+          "title": "Such Great Heights",
+          "genres": {
+            "pop": 0.6,
+            "electronic": 0.4
+          }
+        },
+        {
+          "id": "demo-133",
+          "title": "Let It Happen",
+          "genres": {
+            "pop": 0.6,
+            "electronic": 0.4
+          }
+        }
+      ]
+    },
+    {
+      "mode": "analysis",
+      "axes": [
+        "pop",
+        "folk"
+      ],
+      "point": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "results": []
+    },
+    {
+      "mode": "analysis",
+      "axes": [
+        "pop",
+        "classical"
+      ],
+      "point": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "results": []
+    },
+    {
+      "mode": "analysis",
+      "axes": [
+        "pop",
+        "funk"
+      ],
+      "point": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "results": []
+    },
+    {
+      "mode": "analysis",
+      "axes": [
+        "pop",
+        "afro"
+      ],
+      "point": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "results": [
+        {
+          "id": "demo-112",
+          "title": "Calm Down",
+          "genres": {
+            "afro": 0.6,
+            "pop": 0.4
+          }
+        }
+      ]
+    },
+    {
+      "mode": "analysis",
+      "axes": [
+        "rock",
+        "electronic"
+      ],
+      "point": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "results": [
+        {
+          "id": "demo-138",
+          "title": "Dance Yrself Clean",
+          "genres": {
+            "electronic": 0.6,
+            "rock": 0.4
+          }
+        },
+        {
+          "id": "demo-139",
+          "title": "Head Like a Hole",
+          "genres": {
+            "rock": 0.6,
+            "electronic": 0.4
+          }
+        }
+      ]
+    },
+    {
+      "mode": "analysis",
+      "axes": [
+        "rock",
+        "folk"
+      ],
+      "point": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "results": [
+        {
+          "id": "demo-062",
+          "title": "Fast Car",
+          "genres": {
+            "folk": 0.6,
+            "rock": 0.4
+          }
+        }
+      ]
+    },
+    {
+      "mode": "analysis",
+      "axes": [
+        "rock",
+        "classical"
+      ],
+      "point": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "results": []
+    },
+    {
+      "mode": "analysis",
+      "axes": [
+        "rock",
+        "funk"
+      ],
+      "point": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "results": []
+    },
+    {
+      "mode": "analysis",
+      "axes": [
+        "rock",
+        "afro"
+      ],
+      "point": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "results": []
+    },
+    {
+      "mode": "analysis",
+      "axes": [
+        "electronic",
+        "folk"
+      ],
+      "point": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "results": []
+    },
+    {
+      "mode": "analysis",
+      "axes": [
+        "electronic",
+        "classical"
+      ],
+      "point": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "results": []
+    },
+    {
+      "mode": "analysis",
+      "axes": [
+        "electronic",
+        "funk"
+      ],
+      "point": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "results": []
+    },
+    {
+      "mode": "analysis",
+      "axes": [
+        "electronic",
+        "afro"
+      ],
+      "point": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "results": []
+    },
+    {
+      "mode": "analysis",
+      "axes": [
+        "folk",
+        "classical"
+      ],
+      "point": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "results": []
+    },
+    {
+      "mode": "analysis",
+      "axes": [
+        "folk",
+        "funk"
+      ],
+      "point": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "results": []
+    },
+    {
+      "mode": "analysis",
+      "axes": [
+        "folk",
+        "afro"
+      ],
+      "point": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "results": []
+    },
+    {
+      "mode": "analysis",
+      "axes": [
+        "classical",
+        "funk"
+      ],
+      "point": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "results": []
+    },
+    {
+      "mode": "analysis",
+      "axes": [
+        "classical",
+        "afro"
+      ],
+      "point": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "results": []
+    },
+    {
+      "mode": "analysis",
+      "axes": [
+        "funk",
+        "afro"
+      ],
+      "point": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "results": []
+    }
+  ],
+  "scope": "Offline structural checks of all demo entries; recommendations evaluated against the unchanged 12-entry sample collection (revised annotations). No live lookup or human listening performed.",
+  "entries": 112,
+  "sampleEntries": 12,
+  "structuralFindings": [],
+  "possibleDuplicatePairs": [],
+  "compositionsWithoutRecording": [
+    {
+      "id": "demo-043",
+      "title": "Clair de lune",
+      "composer": "Claude Debussy"
+    },
+    {
+      "id": "demo-044",
+      "title": "Gymnopédie No. 1",
+      "composer": "Erik Satie"
+    },
+    {
+      "id": "demo-045",
+      "title": "Spiegel im Spiegel",
+      "composer": "Arvo Pärt"
+    }
+  ],
+  "entriesWithoutProviderIdOrISRC": 0,
+  "entriesWithSpotifyDirectLink": 0,
+  "entriesWithSpotifyPlaybackSelection": 112,
+  "compositionPlaybackSelections": [
+    {
+      "id": "demo-043",
+      "recording": {
+        "catalogTitle": "Clair de lune",
+        "catalogArtist": "Claude Debussy",
+        "spotifyId": "6kf7ZCJjEbjZXikivKOsvJ",
+        "title": "Clair de lune",
+        "artists": [
+          "Claude Debussy",
+          "Alexis Weissenberg"
+        ]
+      }
+    },
+    {
+      "id": "demo-044",
+      "recording": {
+        "catalogTitle": "Gymnopédie No. 1",
+        "catalogArtist": "Erik Satie",
+        "spotifyId": "5NGtFXVpXSvwunEIGeviY3",
+        "title": "Gymnopédie No. 1",
+        "artists": [
+          "Erik Satie",
+          "Philippe Entremont"
+        ]
+      }
+    },
+    {
+      "id": "demo-045",
+      "recording": {
+        "catalogTitle": "Spiegel im Spiegel",
+        "catalogArtist": "Arvo Pärt",
+        "spotifyId": "58i6YHZ4xZtxwGMhWVOWFD",
+        "title": "Spiegel im Spiegel",
+        "artists": [
+          "Arvo Pärt",
+          "Duo Gazzana"
+        ]
+      }
+    }
+  ],
+  "entriesWithFineStyleEvidence": 0,
+  "provisionalWeights": 112,
+  "referenceLabels": {
+    "Spotify recording (identity only; genre is curated)": 92,
+    "Song genre reference (map weights are a convention)": 20
+  },
+  "coverage": [
+    {
+      "genre": "jazz",
+      "positiveWeightEntries": 17,
+      "pureEntries": 10
+    },
+    {
+      "genre": "hiphop",
+      "positiveWeightEntries": 19,
+      "pureEntries": 11
+    },
+    {
+      "genre": "soul",
+      "positiveWeightEntries": 15,
+      "pureEntries": 13
+    },
+    {
+      "genre": "pop",
+      "positiveWeightEntries": 15,
+      "pureEntries": 10
+    },
+    {
+      "genre": "rock",
+      "positiveWeightEntries": 11,
+      "pureEntries": 7
+    },
+    {
+      "genre": "electronic",
+      "positiveWeightEntries": 22,
+      "pureEntries": 15
+    },
+    {
+      "genre": "folk",
+      "positiveWeightEntries": 11,
+      "pureEntries": 10
+    },
+    {
+      "genre": "classical",
+      "positiveWeightEntries": 9,
+      "pureEntries": 9
+    },
+    {
+      "genre": "funk",
+      "positiveWeightEntries": 9,
+      "pureEntries": 6
+    },
+    {
+      "genre": "afro",
+      "positiveWeightEntries": 6,
+      "pureEntries": 2
+    }
+  ],
+  "blendedEntries": 19,
+  "reviewCases": [
+    {
+      "id": "Q01",
+      "name": "Single genre: Jazz",
+      "mode": "analysis",
+      "axes": [
+        "jazz",
+        "hiphop"
+      ],
+      "point": {
+        "x": 1,
+        "y": 0
+      },
+      "action": "Select Two genres; in Sidebar → Map controls & filters: Jazz horizontal 100; Hip-hop vertical 0; Explore location",
+      "judgment": "Listen for Jazz fit, not personal liking.",
+      "results": [
+        {
+          "id": "demo-002",
+          "title": "Take Five",
+          "artist": "The Dave Brubeck Quartet",
+          "kind": "track",
+          "score": 1,
+          "reason": "Jazz weight 100% · Hip-hop weight 0%"
+        },
+        {
+          "id": "demo-003",
+          "title": "My Favorite Things",
+          "artist": "John Coltrane",
+          "kind": "track",
+          "score": 1,
+          "reason": "Jazz weight 100% · Hip-hop weight 0%"
+        },
+        {
+          "id": "demo-004",
+          "title": "Cantaloupe Island",
+          "artist": "Herbie Hancock",
+          "kind": "track",
+          "score": 1,
+          "reason": "Jazz weight 100% · Hip-hop weight 0%"
+        },
+        {
+          "id": "demo-006",
+          "title": "Waltz for Debby",
+          "artist": "Bill Evans Trio",
+          "kind": "track",
+          "score": 1,
+          "reason": "Jazz weight 100% · Hip-hop weight 0%"
+        },
+        {
+          "id": "demo-061",
+          "title": "Don’t Know Why",
+          "artist": "Norah Jones",
+          "kind": "track",
+          "score": 1,
+          "reason": "Jazz weight 100% · Hip-hop weight 0%"
+        },
+        {
+          "id": "demo-113",
+          "title": "Goodbye Pork Pie Hat",
+          "artist": "Charles Mingus",
+          "kind": "track",
+          "score": 1,
+          "reason": "Jazz weight 100% · Hip-hop weight 0%"
+        }
+      ]
+    },
+    {
+      "id": "Q02",
+      "name": "Jazz + Hip-hop",
+      "mode": "analysis",
+      "axes": [
+        "jazz",
+        "hiphop"
+      ],
+      "point": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "action": "Sidebar → Map controls & filters → Jazz + hip-hop",
+      "judgment": "Does each result support both Jazz and Hip-hop?",
+      "results": [
+        {
+          "id": "demo-012",
+          "title": "Electric Relaxation",
+          "artist": "A Tribe Called Quest",
+          "kind": "track",
+          "score": 0.9,
+          "reason": "Jazz weight 40% · Hip-hop weight 60%"
+        },
+        {
+          "id": "demo-049",
+          "title": "Feather",
+          "artist": "Nujabes",
+          "kind": "track",
+          "score": 0.9,
+          "reason": "Jazz weight 40% · Hip-hop weight 60%"
+        },
+        {
+          "id": "demo-052",
+          "title": "Rebirth of Slick (Cool Like Dat)",
+          "artist": "Digable Planets",
+          "kind": "track",
+          "score": 0.9,
+          "reason": "Jazz weight 40% · Hip-hop weight 60%"
+        },
+        {
+          "id": "demo-053",
+          "title": "Cantaloop (Flip Fantasia)",
+          "artist": "Us3",
+          "kind": "track",
+          "score": 0.9,
+          "reason": "Jazz weight 40% · Hip-hop weight 60%"
+        }
+      ]
+    },
+    {
+      "id": "Q03",
+      "name": "Rock + Electronic",
+      "mode": "analysis",
+      "axes": [
+        "rock",
+        "electronic"
+      ],
+      "point": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "action": "Sidebar → Map controls & filters → Rock + electronic",
+      "judgment": "Does each result support both Rock and Electronic?",
+      "results": [
+        {
+          "id": "demo-138",
+          "title": "Dance Yrself Clean",
+          "artist": "LCD Soundsystem",
+          "kind": "track",
+          "score": 0.9,
+          "reason": "Rock weight 40% · Electronic weight 60%"
+        },
+        {
+          "id": "demo-139",
+          "title": "Head Like a Hole",
+          "artist": "Nine Inch Nails",
+          "kind": "track",
+          "score": 0.9,
+          "reason": "Rock weight 60% · Electronic weight 40%"
+        }
+      ]
+    },
+    {
+      "id": "Q04",
+      "name": "Folk + Rock",
+      "mode": "analysis",
+      "axes": [
+        "folk",
+        "rock"
+      ],
+      "point": {
+        "x": 0.65,
+        "y": 0.35
+      },
+      "action": "Select Two genres; in Sidebar → Map controls & filters: Folk horizontal 65; Rock vertical 35; Explore location",
+      "judgment": "Do the relative Folk and Rock weights make musical sense?",
+      "results": [
+        {
+          "id": "demo-062",
+          "title": "Fast Car",
+          "artist": "Tracy Chapman",
+          "kind": "track",
+          "score": 0.95,
+          "reason": "Folk weight 60% · Rock weight 40%"
+        }
+      ]
+    },
+    {
+      "id": "Q05",
+      "name": "Sparse Classical + Hip-hop",
+      "mode": "analysis",
+      "axes": [
+        "classical",
+        "hiphop"
+      ],
+      "point": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "action": "Select Two genres; in Sidebar → Map controls & filters: Classical horizontal 50; Hip-hop vertical 50; Explore location",
+      "judgment": "An empty result is appropriate if the catalog has no support; do not force a match.",
+      "results": []
+    },
+    {
+      "id": "Q06",
+      "name": "Single genre: Funk",
+      "mode": "analysis",
+      "axes": [
+        "funk",
+        "jazz"
+      ],
+      "point": {
+        "x": 1,
+        "y": 0
+      },
+      "action": "Select Two genres; Funk horizontal 100; Jazz vertical 0; Explore location",
+      "judgment": "Listen for Funk fit, not personal liking.",
+      "results": [
+        {
+          "id": "demo-098",
+          "title": "Time (You and I)",
+          "artist": "Khruangbin",
+          "kind": "track",
+          "score": 1,
+          "reason": "Funk weight 100% · Jazz weight 0%"
+        },
+        {
+          "id": "demo-105",
+          "title": "The Payback",
+          "artist": "James Brown",
+          "kind": "track",
+          "score": 1,
+          "reason": "Funk weight 100% · Jazz weight 0%"
+        },
+        {
+          "id": "demo-106",
+          "title": "Flash Light",
+          "artist": "Parliament",
+          "kind": "track",
+          "score": 1,
+          "reason": "Funk weight 100% · Jazz weight 0%"
+        },
+        {
+          "id": "demo-107",
+          "title": "Dean Town",
+          "artist": "Vulfpeck",
+          "kind": "track",
+          "score": 1,
+          "reason": "Funk weight 100% · Jazz weight 0%"
+        },
+        {
+          "id": "demo-149",
+          "title": "Cissy Strut",
+          "artist": "The Meters",
+          "kind": "track",
+          "score": 1,
+          "reason": "Funk weight 100% · Jazz weight 0%"
+        },
+        {
+          "id": "demo-150",
+          "title": "Brothers On The Slide",
+          "artist": "Cymande",
+          "kind": "track",
+          "score": 1,
+          "reason": "Funk weight 100% · Jazz weight 0%"
+        }
+      ]
+    },
+    {
+      "id": "Q07",
+      "name": "Jazz + Funk",
+      "mode": "analysis",
+      "axes": [
+        "jazz",
+        "funk"
+      ],
+      "point": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "action": "Sidebar → Map controls & filters → Jazz + funk",
+      "judgment": "Does each result support both Jazz and Funk?",
+      "results": [
+        {
+          "id": "demo-108",
+          "title": "Chameleon",
+          "artist": "Herbie Hancock",
+          "kind": "track",
+          "score": 0.9,
+          "reason": "Jazz weight 40% · Funk weight 60%"
+        }
+      ]
+    },
+    {
+      "id": "Q08",
+      "name": "Shared Afrobeat / Afrobeats region",
+      "mode": "landscape",
+      "point": {
+        "x": 0.46,
+        "y": 0.48
+      },
+      "action": "Landscape; location horizontal 46, vertical 48; Explore location",
+      "judgment": "Do traditional and contemporary examples belong in this shared region, with appropriate neighboring affinities?",
+      "results": [
+        {
+          "id": "demo-111",
+          "title": "Ye",
+          "artist": "Burna Boy",
+          "kind": "track",
+          "score": 0.9999983683171633,
+          "reason": "Afrobeat / Afrobeats"
+        },
+        {
+          "id": "demo-152",
+          "title": "Beng Beng Beng",
+          "artist": "Femi Kuti",
+          "kind": "track",
+          "score": 0.9999983683171633,
+          "reason": "Afrobeat / Afrobeats"
+        },
+        {
+          "id": "demo-109",
+          "title": "Water No Get Enemy",
+          "artist": "Fela Kuti",
+          "kind": "track",
+          "score": 0.9051257131172723,
+          "reason": "Afrobeat / Afrobeats"
+        },
+        {
+          "id": "demo-110",
+          "title": "Zombie",
+          "artist": "Fela Kuti",
+          "kind": "track",
+          "score": 0.9051257131172723,
+          "reason": "Afrobeat / Afrobeats"
+        },
+        {
+          "id": "demo-153",
+          "title": "Essence (feat. Tems)",
+          "artist": "Wizkid",
+          "kind": "track",
+          "score": 0.9045905195655022,
+          "reason": "Afrobeat / Afrobeats"
+        },
+        {
+          "id": "demo-112",
+          "title": "Calm Down",
+          "artist": "Rema",
+          "kind": "track",
+          "score": 0.8320929602305528,
+          "reason": "Afrobeat / Afrobeats"
+        }
+      ]
+    },
+    {
+      "id": "Q09",
+      "name": "Afrobeat / Afrobeats + Hip-hop",
+      "mode": "analysis",
+      "axes": [
+        "afro",
+        "hiphop"
+      ],
+      "point": {
+        "x": 0.6,
+        "y": 0.25
+      },
+      "action": "Select Two genres; Afrobeat / Afrobeats horizontal 60; Hip-hop vertical 25; Explore location",
+      "judgment": "Do both Afrobeat / Afrobeats and Hip-hop weights fit this recording?",
+      "results": []
+    },
+    {
+      "id": "Q10",
+      "name": "Sparse Afrobeat / Afrobeats + Classical",
+      "mode": "analysis",
+      "axes": [
+        "afro",
+        "classical"
+      ],
+      "point": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "action": "Select Two genres; Afrobeat / Afrobeats horizontal 50; Classical vertical 50; Explore location",
+      "judgment": "Leave empty when the catalog has no evidence for this combination.",
+      "results": []
+    }
+  ],
+  "humanReview": "PENDING; numeric scores and structural validity do not establish musical quality."
+}

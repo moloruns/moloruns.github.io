@@ -1,0 +1,387 @@
+[
+  {
+    "pair": [
+      "jazz",
+      "hiphop"
+    ],
+    "share": 50,
+    "results": [
+      "demo-012",
+      "demo-049",
+      "demo-052",
+      "demo-053"
+    ]
+  },
+  {
+    "pair": [
+      "jazz",
+      "soul"
+    ],
+    "share": 50,
+    "results": []
+  },
+  {
+    "pair": [
+      "jazz",
+      "pop"
+    ],
+    "share": 50,
+    "results": []
+  },
+  {
+    "pair": [
+      "jazz",
+      "rock"
+    ],
+    "share": 50,
+    "results": []
+  },
+  {
+    "pair": [
+      "jazz",
+      "electronic"
+    ],
+    "share": 50,
+    "results": []
+  },
+  {
+    "pair": [
+      "jazz",
+      "folk"
+    ],
+    "share": 50,
+    "results": []
+  },
+  {
+    "pair": [
+      "jazz",
+      "classical"
+    ],
+    "share": 50,
+    "results": []
+  },
+  {
+    "pair": [
+      "jazz",
+      "funk"
+    ],
+    "share": 50,
+    "results": [
+      "demo-108"
+    ]
+  },
+  {
+    "pair": [
+      "jazz",
+      "afro"
+    ],
+    "share": 50,
+    "results": []
+  },
+  {
+    "pair": [
+      "hiphop",
+      "soul"
+    ],
+    "share": 50,
+    "results": [
+      "demo-011"
+    ]
+  },
+  {
+    "pair": [
+      "hiphop",
+      "pop"
+    ],
+    "share": 50,
+    "results": []
+  },
+  {
+    "pair": [
+      "hiphop",
+      "rock"
+    ],
+    "share": 50,
+    "results": [
+      "demo-134"
+    ]
+  },
+  {
+    "pair": [
+      "hiphop",
+      "electronic"
+    ],
+    "share": 50,
+    "results": [
+      "demo-054",
+      "demo-085"
+    ]
+  },
+  {
+    "pair": [
+      "hiphop",
+      "folk"
+    ],
+    "share": 50,
+    "results": []
+  },
+  {
+    "pair": [
+      "hiphop",
+      "classical"
+    ],
+    "share": 50,
+    "results": []
+  },
+  {
+    "pair": [
+      "hiphop",
+      "funk"
+    ],
+    "share": 50,
+    "results": []
+  },
+  {
+    "pair": [
+      "hiphop",
+      "afro"
+    ],
+    "share": 50,
+    "results": []
+  },
+  {
+    "pair": [
+      "soul",
+      "pop"
+    ],
+    "share": 50,
+    "results": []
+  },
+  {
+    "pair": [
+      "soul",
+      "rock"
+    ],
+    "share": 50,
+    "results": []
+  },
+  {
+    "pair": [
+      "soul",
+      "electronic"
+    ],
+    "share": 50,
+    "results": []
+  },
+  {
+    "pair": [
+      "soul",
+      "folk"
+    ],
+    "share": 50,
+    "results": []
+  },
+  {
+    "pair": [
+      "soul",
+      "classical"
+    ],
+    "share": 50,
+    "results": []
+  },
+  {
+    "pair": [
+      "soul",
+      "funk"
+    ],
+    "share": 50,
+    "results": []
+  },
+  {
+    "pair": [
+      "soul",
+      "afro"
+    ],
+    "share": 50,
+    "results": []
+  },
+  {
+    "pair": [
+      "pop",
+      "rock"
+    ],
+    "share": 50,
+    "results": []
+  },
+  {
+    "pair": [
+      "pop",
+      "electronic"
+    ],
+    "share": 50,
+    "results": [
+      "demo-023",
+      "demo-064",
+      "demo-133"
+    ]
+  },
+  {
+    "pair": [
+      "pop",
+      "folk"
+    ],
+    "share": 50,
+    "results": []
+  },
+  {
+    "pair": [
+      "pop",
+      "classical"
+    ],
+    "share": 50,
+    "results": []
+  },
+  {
+    "pair": [
+      "pop",
+      "funk"
+    ],
+    "share": 50,
+    "results": []
+  },
+  {
+    "pair": [
+      "pop",
+      "afro"
+    ],
+    "share": 50,
+    "results": [
+      "demo-112"
+    ]
+  },
+  {
+    "pair": [
+      "rock",
+      "electronic"
+    ],
+    "share": 50,
+    "results": [
+      "demo-138",
+      "demo-139"
+    ]
+  },
+  {
+    "pair": [
+      "rock",
+      "folk"
+    ],
+    "share": 50,
+    "results": [
+      "demo-062"
+    ]
+  },
+  {
+    "pair": [
+      "rock",
+      "classical"
+    ],
+    "share": 50,
+    "results": []
+  },
+  {
+    "pair": [
+      "rock",
+      "funk"
+    ],
+    "share": 50,
+    "results": []
+  },
+  {
+    "pair": [
+      "rock",
+      "afro"
+    ],
+    "share": 50,
+    "results": []
+  },
+  {
+    "pair": [
+      "electronic",
+      "folk"
+    ],
+    "share": 50,
+    "results": []
+  },
+  {
+    "pair": [
+      "electronic",
+      "classical"
+    ],
+    "share": 50,
+    "results": []
+  },
+  {
+    "pair": [
+      "electronic",
+      "funk"
+    ],
+    "share": 50,
+    "results": []
+  },
+  {
+    "pair": [
+      "electronic",
+      "afro"
+    ],
+    "share": 50,
+    "results": []
+  },
+  {
+    "pair": [
+      "folk",
+      "classical"
+    ],
+    "share": 50,
+    "results": []
+  },
+  {
+    "pair": [
+      "folk",
+      "funk"
+    ],
+    "share": 50,
+    "results": []
+  },
+  {
+    "pair": [
+      "folk",
+      "afro"
+    ],
+    "share": 50,
+    "results": []
+  },
+  {
+    "pair": [
+      "classical",
+      "funk"
+    ],
+    "share": 50,
+    "results": []
+  },
+  {
+    "pair": [
+      "classical",
+      "afro"
+    ],
+    "share": 50,
+    "results": []
+  },
+  {
+    "pair": [
+      "funk",
+      "afro"
+    ],
+    "share": 50,
+    "results": []
+  }
+]

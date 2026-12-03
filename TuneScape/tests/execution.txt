@@ -1,0 +1,442 @@
+TAP version 13
+# Subtest: C66 demo diversity retains >100 songs, all main regions and stable identities
+ok 1 - C66 demo diversity retains >100 songs, all main regions and stable identities
+  ---
+  duration_ms: 3.509084
+  type: 'test'
+  ...
+# Subtest: C67 primary genres replace unsupported splits; blends require explicit song support
+ok 2 - C67 primary genres replace unsupported splits; blends require explicit song support
+  ---
+  duration_ms: 2.175417
+  type: 'test'
+  ...
+# Subtest: C68 saved demo updates preserve annotations, retired songs and imported recording identities
+ok 3 - C68 saved demo updates preserve annotations, retired songs and imported recording identities
+  ---
+  duration_ms: 17.022708
+  type: 'test'
+  ...
+# Subtest: C69 demo migration never replaces manual, provider, mismatched or ambiguous annotations
+ok 4 - C69 demo migration never replaces manual, provider, mismatched or ambiguous annotations
+  ---
+  duration_ms: 0.227209
+  type: 'test'
+  ...
+# Subtest: C70 all 45 genre pairs use chosen weights, independent of landscape anchors
+ok 5 - C70 all 45 genre pairs use chosen weights, independent of landscape anchors
+  ---
+  duration_ms: 44.039583
+  type: 'test'
+  ...
+# Subtest: C71 actual catalog supports different crossover pairs and honest missing combinations
+ok 6 - C71 actual catalog supports different crossover pairs and honest missing combinations
+  ---
+  duration_ms: 5.868
+  type: 'test'
+  ...
+# Subtest: C72 checked recording identities exclude saved imports despite title and credit differences
+ok 7 - C72 checked recording identities exclude saved imports despite title and credit differences
+  ---
+  duration_ms: 8.538375
+  type: 'test'
+  ...
+# Subtest: C27 actual reported song matches complete credits and maps Alternative Rap with source evidence
+ok 8 - C27 actual reported song matches complete credits and maps Alternative Rap with source evidence
+  ---
+  duration_ms: 2.188709
+  type: 'test'
+  ...
+# Subtest: C28 same rule handles electronic genre and rejects remixes, covers, wrong credits and duration conflicts
+ok 9 - C28 same rule handles electronic genre and rejects remixes, covers, wrong credits and duration conflicts
+  ---
+  duration_ms: 1.613375
+  type: 'test'
+  ...
+# Subtest: C29 empty, unsupported and conflicting candidates are distinct and never receive fabricated positions
+ok 10 - C29 empty, unsupported and conflicting candidates are distinct and never receive fabricated positions
+  ---
+  duration_ms: 0.9645
+  type: 'test'
+  ...
+# Subtest: C30 catalog service serializes and spaces requests, caches responses, validates input and retries errors
+ok 11 - C30 catalog service serializes and spaces requests, caches responses, validates input and retries errors
+  ---
+  duration_ms: 12.953208
+  type: 'test'
+  ...
+# Subtest: C31 catalog batch preserves completed work, cancellation discards late response, and old server gives restart instructions
+ok 12 - C31 catalog batch preserves completed work, cancellation discards late response, and old server gives restart instructions
+  ---
+  duration_ms: 4.567292
+  type: 'test'
+  ...
+# Subtest: C32 backend genre route uses validated catalog adapter and existing origin restrictions
+ok 13 - C32 backend genre route uses validated catalog adapter and existing origin restrictions
+  ---
+  duration_ms: 39.52625
+  type: 'test'
+  ...
+# Subtest: C33 Spotify empty tags and unsupported tags remain diagnostically distinguishable
+ok 14 - C33 Spotify empty tags and unsupported tags remain diagnostically distinguishable
+  ---
+  duration_ms: 0.702875
+  type: 'test'
+  ...
+# Subtest: C34 featured credits can move between title and artist fields without dropping collaborators
+ok 15 - C34 featured credits can move between title and artist fields without dropping collaborators
+  ---
+  duration_ms: 0.430667
+  type: 'test'
+  ...
+# Subtest: C35 diagnostics distinguish empty searches, title/credit rejection and duration rejection
+ok 16 - C35 diagnostics distinguish empty searches, title/credit rejection and duration rejection
+  ---
+  duration_ms: 0.378625
+  type: 'test'
+  ...
+# Subtest: C18 frontend Spotify ID survives an unconfigured or invalid backend value
+ok 17 - C18 frontend Spotify ID survives an unconfigured or invalid backend value
+  ---
+  duration_ms: 1.202208
+  type: 'test'
+  ...
+# Subtest: C19 backend-only configuration and explicit backend precedence still work
+ok 18 - C19 backend-only configuration and explicit backend precedence still work
+  ---
+  duration_ms: 0.121209
+  type: 'test'
+  ...
+# Subtest: C20 missing credentials remain unconfigured and provider readiness stays independent
+ok 19 - C20 missing credentials remain unconfigured and provider readiness stays independent
+  ---
+  duration_ms: 0.116
+  type: 'test'
+  ...
+# Subtest: C01 ordinary anchor favors the relevant genre and excludes the playlist recording
+ok 20 - C01 ordinary anchor favors the relevant genre and excludes the playlist recording
+  ---
+  duration_ms: 2.735417
+  type: 'test'
+  ...
+# Subtest: C02 jazz/hip-hop mixture requires both signals, without title-specific rules
+ok 21 - C02 jazz/hip-hop mixture requires both signals, without title-specific rules
+  ---
+  duration_ms: 30.789958
+  type: 'test'
+  ...
+# Subtest: C03 different genre combination and changed proportions follow the same rule
+ok 22 - C03 different genre combination and changed proportions follow the same rule
+  ---
+  duration_ms: 14.826917
+  type: 'test'
+  ...
+# Subtest: C04 no-good-match, unknown metadata and broadly ambiguous targets stay empty
+ok 23 - C04 no-good-match, unknown metadata and broadly ambiguous targets stay empty
+  ---
+  duration_ms: 3.379333
+  type: 'test'
+  ...
+# Subtest: C05 eligibility preserves alternate recordings, deduplicates and leaves input immutable
+ok 24 - C05 eligibility preserves alternate recordings, deduplicates and leaves input immutable
+  ---
+  duration_ms: 0.6005
+  type: 'test'
+  ...
+# Subtest: C06 axes score displayed attributes including zero weights, with an honest empty region
+ok 25 - C06 axes score displayed attributes including zero weights, with an honest empty region
+  ---
+  duration_ms: 0.343375
+  type: 'test'
+  ...
+# Subtest: C07 CSV retains quoted commas/newlines and reports ambiguous, duplicate, unmatched and invalid rows
+ok 26 - C07 CSV retains quoted commas/newlines and reports ambiguous, duplicate, unmatched and invalid rows
+  ---
+  duration_ms: 4.013791
+  type: 'test'
+  ...
+# Subtest: C08 provider tracks without genre data are saved without invented map coordinates
+ok 27 - C08 provider tracks without genre data are saved without invented map coordinates
+  ---
+  duration_ms: 1.289625
+  type: 'test'
+  ...
+# Subtest: C09 map coordinate transforms remain correct with letterboxing and zoom
+ok 28 - C09 map coordinate transforms remain correct with letterboxing and zoom
+  ---
+  duration_ms: 0.646375
+  type: 'test'
+  ...
+# Subtest: C10 persistence preserves deliberately empty playlists and reports inaccessible storage
+ok 29 - C10 persistence preserves deliberately empty playlists and reports inaccessible storage
+  ---
+  duration_ms: 0.764791
+  type: 'test'
+  ...
+# Subtest: C17 nonadjacent genres have an ambiguous landscape projection but precise selected axes
+ok 30 - C17 nonadjacent genres have an ambiguous landscape projection but precise selected axes
+  ---
+  duration_ms: 0.321833
+  type: 'test'
+  ...
+# Subtest: C60 one shared Afro region retains distinct styles and Indie remains within existing families
+ok 31 - C60 one shared Afro region retains distinct styles and Indie remains within existing families
+  ---
+  duration_ms: 5.900958
+  type: 'test'
+  ...
+# Subtest: C61 source blends move arbitrary songs toward corresponding neighbors without artist-name rules
+ok 32 - C61 source blends move arbitrary songs toward corresponding neighbors without artist-name rules
+  ---
+  duration_ms: 0.827167
+  type: 'test'
+  ...
+# Subtest: C62 new regions use the same blend ranking and uncertainty gates as every other genre
+ok 33 - C62 new regions use the same blend ranking and uncertainty gates as every other genre
+  ---
+  duration_ms: 1.921542
+  type: 'test'
+  ...
+# Subtest: C63 old saved artist and catalog evidence gains supported regions without network or annotation loss
+ok 34 - C63 old saved artist and catalog evidence gains supported regions without network or annotation loss
+  ---
+  duration_ms: 2.046792
+  type: 'test'
+  ...
+# Subtest: C64 ambiguous, unsupported, personal and curated evidence is never silently reclassified
+ok 35 - C64 ambiguous, unsupported, personal and curated evidence is never silently reclassified
+  ---
+  duration_ms: 0.199583
+  type: 'test'
+  ...
+# Subtest: C65 new-region catalog coverage, playback and collection contours work through shared mechanisms
+ok 36 - C65 new-region catalog coverage, playback and collection contours work through shared mechanisms
+  ---
+  duration_ms: 89.852792
+  type: 'test'
+  ...
+# Subtest: C47 shared fine profiles coincide, partial overlap is nearby, and atypical tags move farther from the genre center
+ok 37 - C47 shared fine profiles coincide, partial overlap is nearby, and atypical tags move farther from the genre center
+  ---
+  duration_ms: 20.262416
+  type: 'test'
+  ...
+# Subtest: C48 electronic and folk profiles use the same rule; genre blends retain their broad base and positions are order reproducible
+ok 38 - C48 electronic and folk profiles use the same rule; genre blends retain their broad base and positions are order reproducible
+  ---
+  duration_ms: 4.089875
+  type: 'test'
+  ...
+# Subtest: C49 missing/unsupported styles, sparse peers, empty overrides, artist exclusion and disabled placement stay explicit
+ok 39 - C49 missing/unsupported styles, sparse peers, empty overrides, artist exclusion and disabled placement stay explicit
+  ---
+  duration_ms: 3.853542
+  type: 'test'
+  ...
+# Subtest: C50 contours track semantic positions and edits, not decorative anchors; filters do not refit placement
+ok 40 - C50 contours track semantic positions and edits, not decorative anchors; filters do not refit placement
+  ---
+  duration_ms: 54.523875
+  type: 'test'
+  ...
+# Subtest: C51 zoom region names use saved evidence across genres and keep artist scope, unknowns and singletons explicit
+ok 41 - C51 zoom region names use saved evidence across genres and keep artist scope, unknowns and singletons explicit
+  ---
+  duration_ms: 33.289917
+  type: 'test'
+  ...
+# Subtest: C52 zoom labels reveal at 1.5x, stay within the viewport, avoid overlap and anchor at actual member positions
+ok 42 - C52 zoom labels reveal at 1.5x, stay within the viewport, avoid overlap and anchor at actual member positions
+  ---
+  duration_ms: 1.0865
+  type: 'test'
+  ...
+# Subtest: C53 zoom keeps edge genres visible and reset restores the full map
+ok 43 - C53 zoom keeps edge genres visible and reset restores the full map
+  ---
+  duration_ms: 0.320625
+  type: 'test'
+  ...
+# Subtest: C54 visible style members retain labels when the global concentration is offscreen
+ok 44 - C54 visible style members retain labels when the global concentration is offscreen
+  ---
+  duration_ms: 1.407375
+  type: 'test'
+  ...
+# Subtest: C55 pointer zoom preserves an interior anchor, clamps bounds, and pan scales with zoom
+ok 45 - C55 pointer zoom preserves an interior anchor, clamps bounds, and pan scales with zoom
+  ---
+  duration_ms: 1.790959
+  type: 'test'
+  ...
+# Subtest: C56 playback accepts only exact Spotify tracks or checked demo selections
+ok 46 - C56 playback accepts only exact Spotify tracks or checked demo selections
+  ---
+  duration_ms: 16.012625
+  type: 'test'
+  ...
+# Subtest: C57 expanded catalog has over 100 tracks, stable legacy IDs and no duplicate candidates
+ok 47 - C57 expanded catalog has over 100 tracks, stable legacy IDs and no duplicate candidates
+  ---
+  duration_ms: 83.467583
+  type: 'test'
+  ...
+# Subtest: C58 smaller group labels lie on generated contour vertices, with singleton fallback and source scope retained
+ok 48 - C58 smaller group labels lie on generated contour vertices, with singleton fallback and source scope retained
+  ---
+  duration_ms: 23.642125
+  type: 'test'
+  ...
+# Subtest: C59 all demo entries have checked playback selections, including legacy saves without metadata
+ok 49 - C59 all demo entries have checked playback selections, including legacy saves without metadata
+  ---
+  duration_ms: 2.424208
+  type: 'test'
+  ...
+# Subtest: C11 Spotify current item field normalizes recordings and reports removed/local/non-song entries
+ok 50 - C11 Spotify current item field normalizes recordings and reports removed/local/non-song entries
+  ---
+  duration_ms: 1.746625
+  type: 'test'
+  ...
+# Subtest: C12 Apple library songs preserve explicit metadata and do not invent missing genres
+ok 51 - C12 Apple library songs preserve explicit metadata and do not invent missing genres
+  ---
+  duration_ms: 1.129834
+  type: 'test'
+  ...
+# Subtest: C13 pagination covers all pages and preserves partial results on outage
+ok 52 - C13 pagination covers all pages and preserves partial results on outage
+  ---
+  duration_ms: 1.243
+  type: 'test'
+  ...
+# Subtest: C14 pagination rejects token-leaking origins and cycles; HTTP failures remain explicit
+ok 53 - C14 pagination rejects token-leaking origins and cycles; HTTP failures remain explicit
+  ---
+  duration_ms: 1.206209
+  type: 'test'
+  ...
+# Subtest: C15 MusicKit developer tokens are ES256, short lived and use the configured origin
+ok 54 - C15 MusicKit developer tokens are ES256, short lived and use the configured origin
+  ---
+  duration_ms: 4.079
+  type: 'test'
+  ...
+# Subtest: C16 backend serves public assets, reports missing setup, enforces origin, and protects private files
+ok 55 - C16 backend serves public assets, reports missing setup, enforces origin, and protects private files
+  ---
+  duration_ms: 63.569291
+  type: 'test'
+  ...
+# Subtest: C21 Spotify import retains artist IDs; shared artist lookups tag arbitrary songs once
+ok 56 - C21 Spotify import retains artist IDs; shared artist lookups tag arbitrary songs once
+  ---
+  duration_ms: 2.764584
+  type: 'test'
+  ...
+# Subtest: C22 distinct genre combination weights classified artists equally and retains raw evidence
+ok 57 - C22 distinct genre combination weights classified artists equally and retains raw evidence
+  ---
+  duration_ms: 0.338
+  type: 'test'
+  ...
+# Subtest: C23 absent or unsupported artist genres stay unknown instead of receiving a fabricated position
+ok 58 - C23 absent or unsupported artist genres stay unknown instead of receiving a fabricated position
+  ---
+  duration_ms: 0.289542
+  type: 'test'
+  ...
+# Subtest: C24 previously saved songs recover artists by recording ID, without a duplicate import or name search
+ok 59 - C24 previously saved songs recover artists by recording ID, without a duplicate import or name search
+  ---
+  duration_ms: 1.949
+  type: 'test'
+  ...
+# Subtest: C25 existing track-level genres survive artist fallback and demo catalog enrichment
+ok 60 - C25 existing track-level genres survive artist fallback and demo catalog enrichment
+  ---
+  duration_ms: 0.413791
+  type: 'test'
+  ...
+# Subtest: C26 outage keeps completed updates and retry can fetch fresh metadata; cancellation prevents late writes
+ok 61 - C26 outage keeps completed updates and retry can fetch fresh metadata; cancellation prevents late writes
+  ---
+  duration_ms: 0.731375
+  type: 'test'
+  ...
+# Subtest: C36 stats.fm matches Spotify artist IDs, shares lookups, labels estimates, and preserves existing evidence
+ok 62 - C36 stats.fm matches Spotify artist IDs, shares lookups, labels estimates, and preserves existing evidence
+  ---
+  duration_ms: 13.852708
+  type: 'test'
+  ...
+# Subtest: C37 different combinations weight each classified artist equally and retain unsupported source tags
+ok 63 - C37 different combinations weight each classified artist equally and retain unsupported source tags
+  ---
+  duration_ms: 3.003792
+  type: 'test'
+  ...
+# Subtest: C38 absent, unsupported, ambiguous and missing-ID cases stay distinct; existing tags survive
+ok 64 - C38 absent, unsupported, ambiguous and missing-ID cases stay distinct; existing tags survive
+  ---
+  duration_ms: 11.19375
+  type: 'test'
+  ...
+# Subtest: C39 backend serializes, spaces and caches public ID lookups; expiry and failures allow retry
+ok 65 - C39 backend serializes, spaces and caches public ID lookups; expiry and failures allow retry
+  ---
+  duration_ms: 1.546125
+  type: 'test'
+  ...
+# Subtest: C40 interrupted stats.fm batches retain completed work and never apply late cancelled results
+ok 66 - C40 interrupted stats.fm batches retain completed work and never apply late cancelled results
+  ---
+  duration_ms: 7.493958
+  type: 'test'
+  ...
+# Subtest: C41 backend exposes only slim public evidence, validates inputs and enforces existing origin restrictions
+ok 67 - C41 backend exposes only slim public evidence, validates inputs and enforces existing origin restrictions
+  ---
+  duration_ms: 31.720333
+  type: 'test'
+  ...
+# Subtest: C42 recovered legacy artist IDs remain available to stats.fm after Spotify genre lookup fails
+ok 68 - C42 recovered legacy artist IDs remain available to stats.fm after Spotify genre lookup fails
+  ---
+  duration_ms: 3.415708
+  type: 'test'
+  ...
+# Subtest: C43 finer source styles survive independently of broad weights, with spelling equivalence and provenance
+ok 69 - C43 finer source styles survive independently of broad weights, with spelling equivalence and provenance
+  ---
+  duration_ms: 2.015667
+  type: 'test'
+  ...
+# Subtest: C44 different styles require all selected labels; broad mixtures, ambiguous identities and missing metadata provide no fine evidence
+ok 70 - C44 different styles require all selected labels; broad mixtures, ambiguous identities and missing metadata provide no fine evidence
+  ---
+  duration_ms: 15.765334
+  type: 'test'
+  ...
+# Subtest: C45 song corrections override all suggestions, preserve evidence/weights, support intentional empty lists and reset, and persist
+ok 71 - C45 song corrections override all suggestions, preserve evidence/weights, support intentional empty lists and reset, and persist
+  ---
+  duration_ms: 2.587291
+  type: 'test'
+  ...
+# Subtest: C46 new Apple imports preserve raw genre names and unsupported catalog labels without implying artist or measured-song evidence
+ok 72 - C46 new Apple imports preserve raw genre names and unsupported catalog labels without implying artist or measured-song evidence
+  ---
+  duration_ms: 0.495375
+  type: 'test'
+  ...
+1..72
+# tests 72
+# suites 0
+# pass 72
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 428.013916

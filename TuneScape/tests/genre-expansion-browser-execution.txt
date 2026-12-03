@@ -1,0 +1,5 @@
+PASS G01: saved raw artist evidence maps immediately into Funk and one shared Afrobeat / Afrobeats region; traditional and contemporary blends occupy different positions, unknowns stay unmapped, and both new regions generate collection contours.
+PASS G02: Afrobeat, Afrobeats and indie pop remain distinct working style filters, and zoom reveals the saved Afrobeat style label.
+PASS G03: new blend shortcuts return discoveries; a new demo supports Listen, Add and new genre axes. Spotify iframe network blocked; no audio test.
+PASS G04: refreshed metadata and personal corrections survive saving/reload; 390px drawer and long genre axis label fit without horizontal overflow; no uncaught errors.
+Isolated browser fixtures; no user accounts or audio playback tested.

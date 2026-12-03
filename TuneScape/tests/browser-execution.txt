@@ -1,0 +1,9 @@
+PASS B01: sample has 12 songs and jazz/hip-hop initial discovery has at least 3 results.
+PASS B02: add, refresh persistence, and remove update playlist counts.
+PASS B03: rock/electronic gives a different discovery set; fit rating is persisted.
+PASS B04: impossible axes position returns empty; duplicate axes are swapped.
+PASS B05: CSV imports matching song and reports unmatched row. Spotify is configured; sign-in tested separately.
+PASS B06: real pointer click after zoom selects expected normalized location.
+PASS B07: 390px mobile layout and import dialog have no horizontal overflow.
+PASS B08: no uncaught JavaScript exceptions during the exercised flow.
+Local Chrome via CDP; no provider authorization or live import performed.

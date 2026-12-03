@@ -1,0 +1,9 @@
+Playlist metadata audit: 24 imported songs; 12 demo songs excluded.
+User explicitly approved Apple and MusicBrainz artist/title lookups.
+Before (without duration): {"unsupported":3,"matched":7,"no-match":13,"ambiguous":1}
+After (without duration): {"unsupported":3,"matched":8,"no-match":12,"ambiguous":1}
+Featured-credit repair recovered one additional supported match.
+Title-focused Apple searches recovered no further qualifying entries.
+MusicBrainz: 5 nonempty searches with no recording tags, 4 empty searches, 3 persistent HTTP503 errors after one retry.
+35/35 Node cases pass, including C34 alternate credit placement, missing/changed guest/version/duration rejection, and C35 diagnostics.
+Full artist/title report is local-only in .local/playlist-coverage.json (gitignored). No audio/lyrics or Spotify credentials accessed.

@@ -1,0 +1,120 @@
+{
+  "checkedAt": "2026-12-02",
+  "method": "Public stats.fm search and Spotify album pages supplied candidates; selected Spotify embed title and artist metadata were checked. No account or audio listening. These sources establish identity, not provisional genre weights.",
+  "checked": 8,
+  "reportedPlayable": 8,
+  "records": [
+    {
+      "id": "demo-105",
+      "catalogTitle": "The Payback",
+      "catalogArtist": "James Brown",
+      "spotifyId": "5OcyX5eg7VrJuI833qOCUc",
+      "title": "The Payback",
+      "artists": [
+        "James Brown"
+      ],
+      "isPlayable": true,
+      "playabilityReason": "PLAYABLE",
+      "checkedAt": "2026-12-02",
+      "source": "https://open.spotify.com/embed/track/5OcyX5eg7VrJuI833qOCUc"
+    },
+    {
+      "id": "demo-106",
+      "catalogTitle": "Flash Light",
+      "catalogArtist": "Parliament",
+      "spotifyId": "1v1PV2wERHiMPesMWX0qmO",
+      "title": "Flash Light",
+      "artists": [
+        "Parliament"
+      ],
+      "isPlayable": true,
+      "playabilityReason": "PLAYABLE",
+      "checkedAt": "2026-12-02",
+      "source": "https://open.spotify.com/embed/track/1v1PV2wERHiMPesMWX0qmO"
+    },
+    {
+      "id": "demo-107",
+      "catalogTitle": "Dean Town",
+      "catalogArtist": "Vulfpeck",
+      "spotifyId": "1oOD1pV43cV9sHg97aBdLs",
+      "title": "Dean Town",
+      "artists": [
+        "Vulfpeck"
+      ],
+      "isPlayable": true,
+      "playabilityReason": "PLAYABLE",
+      "checkedAt": "2026-12-02",
+      "source": "https://open.spotify.com/embed/track/1oOD1pV43cV9sHg97aBdLs"
+    },
+    {
+      "id": "demo-108",
+      "catalogTitle": "Chameleon",
+      "catalogArtist": "Herbie Hancock",
+      "spotifyId": "4Ce66JznW8QbeyTdSzdGwR",
+      "title": "Chameleon",
+      "artists": [
+        "Herbie Hancock"
+      ],
+      "isPlayable": true,
+      "playabilityReason": "PLAYABLE",
+      "checkedAt": "2026-12-02",
+      "source": "https://open.spotify.com/embed/track/4Ce66JznW8QbeyTdSzdGwR"
+    },
+    {
+      "id": "demo-109",
+      "catalogTitle": "Water No Get Enemy",
+      "catalogArtist": "Fela Kuti",
+      "spotifyId": "6HSEFOj3zqiQH65OlRpxwF",
+      "title": "Water No Get Enemy",
+      "artists": [
+        "Fela Kuti"
+      ],
+      "isPlayable": true,
+      "playabilityReason": "PLAYABLE",
+      "checkedAt": "2026-12-02",
+      "source": "https://open.spotify.com/embed/track/6HSEFOj3zqiQH65OlRpxwF"
+    },
+    {
+      "id": "demo-110",
+      "catalogTitle": "Zombie",
+      "catalogArtist": "Fela Kuti",
+      "spotifyId": "3RZoPvPHZsPTTc94DfWSCL",
+      "title": "Zombie",
+      "artists": [
+        "Fela Kuti"
+      ],
+      "isPlayable": true,
+      "playabilityReason": "PLAYABLE",
+      "checkedAt": "2026-12-02",
+      "source": "https://open.spotify.com/embed/track/3RZoPvPHZsPTTc94DfWSCL"
+    },
+    {
+      "id": "demo-111",
+      "catalogTitle": "Ye",
+      "catalogArtist": "Burna Boy",
+      "spotifyId": "3FskQrDXcY24ur2fCvz35O",
+      "title": "Ye",
+      "artists": [
+        "Burna Boy"
+      ],
+      "isPlayable": true,
+      "playabilityReason": "PLAYABLE",
+      "checkedAt": "2026-12-02",
+      "source": "https://open.spotify.com/embed/track/3FskQrDXcY24ur2fCvz35O"
+    },
+    {
+      "id": "demo-112",
+      "catalogTitle": "Calm Down",
+      "catalogArtist": "Rema",
+      "spotifyId": "6hgoYQDUcPyCz7LcTUHKxa",
+      "title": "Calm Down",
+      "artists": [
+        "Rema"
+      ],
+      "isPlayable": true,
+      "playabilityReason": "PLAYABLE",
+      "checkedAt": "2026-12-02",
+      "source": "https://open.spotify.com/embed/track/6hgoYQDUcPyCz7LcTUHKxa"
+    }
+  ]
+}

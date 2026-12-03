@@ -1,0 +1,7 @@
+PASS G01: an old saved song can use catalog fallback without Spotify reconnect or reimport.
+PASS G06: reconnect lookup disables playlist import until it finishes, preventing a new import from missing the active lookup snapshot.
+PASS G02: reconnect automatically tags an existing song, saves it, and adds its map marker without duplication.
+PASS G03: a new playlist tags another genre pair automatically; unsupported and absent tags remain unmapped.
+PASS G04: stop discards late results; removing a song during retry does not restore it.
+PASS G05: tagged tracks and markers survive reload; no uncaught exceptions during the exercised flow.
+Local Chrome, fixture Spotify responses only; live genre availability and musical accuracy are unverified.

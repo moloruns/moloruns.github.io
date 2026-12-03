@@ -1,0 +1,5 @@
+PASS Z01: zoom reveals source-backed labels and counts, artist estimates stay marked, multi-song groups get finer outlines, singletons do not, keyboard activation filters without changing song positions.
+PASS Z02: electronic labels appear in their own region, zoom follows the selected edge cluster, artist exclusion removes its labels, reset hides detail, and Axes remains free of style terrain.
+PASS Z03: mobile labels stay within the map without overlapping; absent style evidence invents no names, and the exercised flow has no uncaught errors.
+PASS Z04: a visible blend retains its style label when the larger same-style concentration is offscreen; count and singleton outline rule use visible members.
+Isolated collections and metadata fixtures; no user account or browser data accessed.

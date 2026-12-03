@@ -1,0 +1,6 @@
+PASS LM01: subgenre layout changes marker positions and real density paths; the comparison toggle restores each layout, details explain the profile, and missing styles/broad genres remain explicit.
+PASS LM02: filtering changes visible terrain without refitting retained song positions; excluding artist evidence removes its fine placement, and restoring it restores the model.
+PASS LM03: editing one song updates positions and contours, persists reproducibly after reload, keeps broad weights, and reset restores source-based geometry.
+PASS LM04: broad analytical axes retain their original coordinates and disable terrain controls; song-style edits affect Landscape only.
+PASS LM05: empty collections have no invented density contours, broad demo discovery still works, and the 390px terrain layout has no horizontal overflow or uncaught exceptions.
+All collections are isolated fixtures. Layout distances describe available metadata within the collection; tests do not validate musical similarity or source accuracy.

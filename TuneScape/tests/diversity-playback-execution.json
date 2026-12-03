@@ -1,0 +1,549 @@
+{
+  "checkedAt": "2026-12-03T03:53:55.333Z",
+  "scope": "Public Spotify embed metadata. Identity and isPlayable only; full listening not tested. Wrong running-version Tears for Fears candidate rejected; selected original title verified. Original Near Light selected, not Nordic Noir performance.",
+  "records": [
+    {
+      "index": 0,
+      "id": "demo-113",
+      "catalogTitle": "Goodbye Pork Pie Hat",
+      "catalogArtist": "Charles Mingus",
+      "primary": "jazz",
+      "spotifyId": "3PJMsxg6rz9FOo6xNiASXz",
+      "title": "Goodbye Pork Pie Hat",
+      "artists": [
+        "Charles Mingus"
+      ],
+      "isPlayable": true
+    },
+    {
+      "index": 1,
+      "id": "demo-114",
+      "catalogTitle": "In a Sentimental Mood",
+      "catalogArtist": "Duke Ellington",
+      "primary": "jazz",
+      "spotifyId": "1kh2lNKH87UFT6xsNaAk99",
+      "title": "In A Sentimental Mood",
+      "artists": [
+        "Duke Ellington",
+        "John Coltrane"
+      ],
+      "isPlayable": true
+    },
+    {
+      "index": 2,
+      "id": "demo-115",
+      "catalogTitle": "Truth",
+      "catalogArtist": "Kamasi Washington",
+      "primary": "jazz",
+      "spotifyId": "5XV8y16vXJENfxa5bQH0LG",
+      "title": "Truth",
+      "artists": [
+        "Kamasi Washington"
+      ],
+      "isPlayable": true
+    },
+    {
+      "index": 3,
+      "id": "demo-116",
+      "catalogTitle": "Journey in Satchidananda",
+      "catalogArtist": "Alice Coltrane",
+      "primary": "jazz",
+      "spotifyId": "2gG3ivmsfylVXLyIJvLXyN",
+      "title": "Journey In Satchidananda",
+      "artists": [
+        "Alice Coltrane",
+        "Pharoah Sanders"
+      ],
+      "isPlayable": true
+    },
+    {
+      "index": 4,
+      "id": "demo-117",
+      "catalogTitle": "Time Moves Slow",
+      "catalogArtist": "BADBADNOTGOOD",
+      "primary": "soul",
+      "spotifyId": "1IqF5PUDUnaykHLs0RWbDO",
+      "title": "Time Moves Slow",
+      "artists": [
+        "BADBADNOTGOOD",
+        "Samuel T. Herring"
+      ],
+      "isPlayable": true
+    },
+    {
+      "index": 5,
+      "id": "demo-118",
+      "catalogTitle": "Doomsday",
+      "catalogArtist": "MF DOOM",
+      "primary": "hiphop",
+      "spotifyId": "7EQvdUJqZ2i7SWvSB2VqGA",
+      "title": "Doomsday",
+      "artists": [
+        "MF DOOM",
+        "Pebbles The Invisible Girl"
+      ],
+      "isPlayable": true
+    },
+    {
+      "index": 6,
+      "id": "demo-119",
+      "catalogTitle": "Time: The Donut of the Heart",
+      "catalogArtist": "J Dilla",
+      "primary": "hiphop",
+      "spotifyId": "6ywnTBL62OTd8HUaztJizb",
+      "title": "Time: The Donut of the Heart",
+      "artists": [
+        "J Dilla"
+      ],
+      "isPlayable": true
+    },
+    {
+      "index": 7,
+      "id": "demo-120",
+      "catalogTitle": "Runnin'",
+      "catalogArtist": "The Pharcyde",
+      "primary": "hiphop",
+      "spotifyId": "0XgpiStoxq1IJncYlPrvZ5",
+      "title": "Runnin'",
+      "artists": [
+        "The Pharcyde"
+      ],
+      "isPlayable": true
+    },
+    {
+      "index": 8,
+      "id": "demo-121",
+      "catalogTitle": "You Got Me",
+      "catalogArtist": "The Roots",
+      "primary": "hiphop",
+      "spotifyId": "4pdLZsxq0y5oJDb6Cxlokw",
+      "title": "You Got Me",
+      "artists": [
+        "The Roots",
+        "Erykah Badu",
+        "Eve"
+      ],
+      "isPlayable": true
+    },
+    {
+      "index": 9,
+      "id": "demo-122",
+      "catalogTitle": "Stakes Is High",
+      "catalogArtist": "De La Soul",
+      "primary": "hiphop",
+      "spotifyId": "5sfXK6yQlY9vSzuR3f3oD8",
+      "title": "Stakes Is High",
+      "artists": [
+        "De La Soul"
+      ],
+      "isPlayable": true
+    },
+    {
+      "index": 10,
+      "id": "demo-123",
+      "catalogTitle": "No Ordinary Love",
+      "catalogArtist": "Sade",
+      "primary": "soul",
+      "spotifyId": "1oaaSrDJimABpOdCEbw2DJ",
+      "title": "No Ordinary Love",
+      "artists": [
+        "Sade"
+      ],
+      "isPlayable": true
+    },
+    {
+      "index": 11,
+      "id": "demo-124",
+      "catalogTitle": "Cranes in the Sky",
+      "catalogArtist": "Solange",
+      "primary": "soul",
+      "spotifyId": "48EjSdYh8wz2gBxxqzrsLe",
+      "title": "Cranes in the Sky",
+      "artists": [
+        "Solange"
+      ],
+      "isPlayable": true
+    },
+    {
+      "index": 12,
+      "id": "demo-125",
+      "catalogTitle": "Why Don't You",
+      "catalogArtist": "Cleo Sol",
+      "primary": "soul",
+      "spotifyId": "6RQ0i7rApnnWSI8uEiGVVF",
+      "title": "Why Don't You",
+      "artists": [
+        "Cleo Sol"
+      ],
+      "isPlayable": true
+    },
+    {
+      "index": 13,
+      "id": "demo-126",
+      "catalogTitle": "Skin Tight",
+      "catalogArtist": "Ravyn Lenae",
+      "primary": "soul",
+      "spotifyId": "2EX7V0BzLYzzXHoRAyhDXd",
+      "title": "Skin Tight",
+      "artists": [
+        "Ravyn Lenae",
+        "Steve Lacy"
+      ],
+      "isPlayable": true
+    },
+    {
+      "index": 14,
+      "id": "demo-127",
+      "catalogTitle": "Nakamarra",
+      "catalogArtist": "Hiatus Kaiyote",
+      "primary": "soul",
+      "spotifyId": "762DAf9E4cOKLjEDsuHDf3",
+      "title": "Nakamarra",
+      "artists": [
+        "Hiatus Kaiyote"
+      ],
+      "isPlayable": true
+    },
+    {
+      "index": 15,
+      "id": "demo-128",
+      "catalogTitle": "Running Up That Hill (A Deal With God)",
+      "catalogArtist": "Kate Bush",
+      "primary": "pop",
+      "spotifyId": "1PtQJZVZIdWIYdARpZRDFO",
+      "title": "Running Up That Hill (A Deal With God)",
+      "artists": [
+        "Kate Bush"
+      ],
+      "isPlayable": true
+    },
+    {
+      "index": 16,
+      "id": "demo-129",
+      "catalogTitle": "Jóga",
+      "catalogArtist": "Björk",
+      "primary": "pop",
+      "spotifyId": "3nschTSboTkjPwgdbrRLyf",
+      "title": "Jóga",
+      "artists": [
+        "Björk"
+      ],
+      "isPlayable": true
+    },
+    {
+      "index": 17,
+      "id": "demo-130",
+      "catalogTitle": "So Hot You're Hurting My Feelings",
+      "catalogArtist": "Caroline Polachek",
+      "primary": "pop",
+      "spotifyId": "5B6Kjha6RRIMWGN7zGsAaT",
+      "title": "So Hot You're Hurting My Feelings",
+      "artists": [
+        "Caroline Polachek"
+      ],
+      "isPlayable": true
+    },
+    {
+      "index": 18,
+      "id": "demo-131",
+      "catalogTitle": "Everybody Wants To Rule The World",
+      "catalogArtist": "Tears For Fears",
+      "primary": "pop",
+      "spotifyId": "4RvWPyQ5RL0ao9LPZeSouE",
+      "title": "Everybody Wants To Rule The World",
+      "artists": [
+        "Tears For Fears"
+      ],
+      "isPlayable": true
+    },
+    {
+      "index": 19,
+      "id": "demo-132",
+      "catalogTitle": "Once in a Lifetime",
+      "catalogArtist": "Talking Heads",
+      "primary": "rock",
+      "spotifyId": "1Tr4K5MU5XYE44umXGDndd",
+      "title": "Once in a Lifetime",
+      "artists": [
+        "Talking Heads"
+      ],
+      "isPlayable": true
+    },
+    {
+      "index": 20,
+      "id": "demo-133",
+      "catalogTitle": "Let It Happen",
+      "catalogArtist": "Tame Impala",
+      "primary": "rock",
+      "spotifyId": "2X485T9Z5Ly0xyaghN73ed",
+      "title": "Let It Happen",
+      "artists": [
+        "Tame Impala"
+      ],
+      "isPlayable": true
+    },
+    {
+      "index": 21,
+      "id": "demo-134",
+      "catalogTitle": "Feel Good Inc.",
+      "catalogArtist": "Gorillaz",
+      "primary": "rock",
+      "spotifyId": "0sgCi2CAPhOwsJgteOV7eg",
+      "title": "Feel Good Inc",
+      "artists": [
+        "Gorillaz"
+      ],
+      "isPlayable": true
+    },
+    {
+      "index": 22,
+      "id": "demo-135",
+      "catalogTitle": "Space Song",
+      "catalogArtist": "Beach House",
+      "primary": "pop",
+      "spotifyId": "0hNhlwnzMLzZSlKGDCuHOo",
+      "title": "Space Song",
+      "artists": [
+        "Beach House"
+      ],
+      "isPlayable": true
+    },
+    {
+      "index": 23,
+      "id": "demo-136",
+      "catalogTitle": "Two Thousand and Seventeen",
+      "catalogArtist": "Four Tet",
+      "primary": "electronic",
+      "spotifyId": "2ZIaH69kaz55RM4Pjx6KXl",
+      "title": "Two Thousand and Seventeen",
+      "artists": [
+        "Four Tet"
+      ],
+      "isPlayable": true
+    },
+    {
+      "index": 24,
+      "id": "demo-137",
+      "catalogTitle": "Nuits Sonores",
+      "catalogArtist": "Floating Points",
+      "primary": "electronic",
+      "spotifyId": "6EbN8Dtjek4BEjL9f085HC",
+      "title": "Nuits Sonores",
+      "artists": [
+        "Floating Points"
+      ],
+      "isPlayable": true
+    },
+    {
+      "index": 25,
+      "id": "demo-138",
+      "catalogTitle": "Dance Yrself Clean",
+      "catalogArtist": "LCD Soundsystem",
+      "primary": "electronic",
+      "spotifyId": "2cmRpmO04TLaKPzmAzySYZ",
+      "title": "Dance Yrself Clean",
+      "artists": [
+        "LCD Soundsystem"
+      ],
+      "isPlayable": true
+    },
+    {
+      "index": 26,
+      "id": "demo-139",
+      "catalogTitle": "Head Like a Hole",
+      "catalogArtist": "Nine Inch Nails",
+      "primary": "rock",
+      "spotifyId": "3ckd4YA4LcD3j50rfIVwUe",
+      "title": "Head Like A Hole",
+      "artists": [
+        "Nine Inch Nails"
+      ],
+      "isPlayable": true
+    },
+    {
+      "index": 27,
+      "id": "demo-140",
+      "catalogTitle": "Turnmills",
+      "catalogArtist": "Maribou State",
+      "primary": "electronic",
+      "spotifyId": "5m4o1robU6yTvFDXXSrH0F",
+      "title": "Turnmills",
+      "artists": [
+        "Maribou State"
+      ],
+      "isPlayable": true
+    },
+    {
+      "index": 28,
+      "id": "demo-141",
+      "catalogTitle": "Ritual Union",
+      "catalogArtist": "Little Dragon",
+      "primary": "electronic",
+      "spotifyId": "5uTjNzGKCQ50synrf9dWmT",
+      "title": "Ritual Union",
+      "artists": [
+        "Little Dragon"
+      ],
+      "isPlayable": true
+    },
+    {
+      "index": 29,
+      "id": "demo-142",
+      "catalogTitle": "La femme d'argent",
+      "catalogArtist": "Air",
+      "primary": "electronic",
+      "spotifyId": "3ZzhV6JIDKWvWR7wiKWD0C",
+      "title": "La femme d'argent",
+      "artists": [
+        "Air"
+      ],
+      "isPlayable": true
+    },
+    {
+      "index": 30,
+      "id": "demo-143",
+      "catalogTitle": "Blue Ridge Mountains",
+      "catalogArtist": "Fleet Foxes",
+      "primary": "folk",
+      "spotifyId": "7bzzC7QIfflM9eEj2aqaYX",
+      "title": "Blue Ridge Mountains",
+      "artists": [
+        "Fleet Foxes"
+      ],
+      "isPlayable": true
+    },
+    {
+      "index": 31,
+      "id": "demo-144",
+      "catalogTitle": "anything",
+      "catalogArtist": "Adrianne Lenker",
+      "primary": "folk",
+      "spotifyId": "4PwWESSlTwzvw9B7bmtTLS",
+      "title": "anything",
+      "artists": [
+        "Adrianne Lenker"
+      ],
+      "isPlayable": true
+    },
+    {
+      "index": 32,
+      "id": "demo-145",
+      "catalogTitle": "What He Wrote",
+      "catalogArtist": "Laura Marling",
+      "primary": "folk",
+      "spotifyId": "55FI88edLc1FZ4WwVyPM3N",
+      "title": "What He Wrote",
+      "artists": [
+        "Laura Marling"
+      ],
+      "isPlayable": true
+    },
+    {
+      "index": 33,
+      "id": "demo-146",
+      "catalogTitle": "Near Light",
+      "catalogArtist": "Ólafur Arnalds",
+      "primary": "classical",
+      "spotifyId": "5ykXsKJqx0GE0dsogxjylG",
+      "title": "Near Light",
+      "artists": [
+        "Ólafur Arnalds"
+      ],
+      "isPlayable": true
+    },
+    {
+      "index": 34,
+      "id": "demo-147",
+      "catalogTitle": "Glass",
+      "catalogArtist": "Hania Rani",
+      "primary": "classical",
+      "spotifyId": "4sQBgAPX981djCcsjDJvQx",
+      "title": "Glass",
+      "artists": [
+        "Hania Rani"
+      ],
+      "isPlayable": true
+    },
+    {
+      "index": 35,
+      "id": "demo-148",
+      "catalogTitle": "Merry Christmas Mr. Lawrence (1996)",
+      "catalogArtist": "Ryuichi Sakamoto",
+      "primary": "classical",
+      "spotifyId": "5VuwAhMCz9EMg3RHL1KUEr",
+      "title": "Merry Christmas Mr. Lawrence - Version for Piano Trio",
+      "artists": [
+        "Ryuichi Sakamoto",
+        "Jaques Morelenbaum",
+        "Everton Nelson"
+      ],
+      "isPlayable": true
+    },
+    {
+      "index": 36,
+      "id": "demo-149",
+      "catalogTitle": "Cissy Strut",
+      "catalogArtist": "The Meters",
+      "primary": "funk",
+      "spotifyId": "0WSlOSMLJWoWUpWci9nnRb",
+      "title": "Cissy Strut",
+      "artists": [
+        "The Meters"
+      ],
+      "isPlayable": true
+    },
+    {
+      "index": 37,
+      "id": "demo-150",
+      "catalogTitle": "Brothers On The Slide",
+      "catalogArtist": "Cymande",
+      "primary": "funk",
+      "spotifyId": "6OKDxL7flqg9Rv7CbHaxmz",
+      "title": "Brothers On The Slide",
+      "artists": [
+        "Cymande"
+      ],
+      "isPlayable": true
+    },
+    {
+      "index": 38,
+      "id": "demo-151",
+      "catalogTitle": "Move On Up",
+      "catalogArtist": "Curtis Mayfield",
+      "primary": "soul",
+      "spotifyId": "2cK7SJ2O3CqDRHeixvFKgh",
+      "title": "Move On Up",
+      "artists": [
+        "Curtis Mayfield"
+      ],
+      "isPlayable": true
+    },
+    {
+      "index": 39,
+      "id": "demo-152",
+      "catalogTitle": "Beng Beng Beng",
+      "catalogArtist": "Femi Kuti",
+      "primary": "afro",
+      "spotifyId": "2A7qQvMZ710KPFpIvRKI9h",
+      "title": "Beng Beng Beng",
+      "artists": [
+        "Femi Kuti"
+      ],
+      "isPlayable": true
+    },
+    {
+      "index": 40,
+      "id": "demo-153",
+      "catalogTitle": "Essence (feat. Tems)",
+      "catalogArtist": "Wizkid",
+      "primary": "afro",
+      "spotifyId": "5FG7Tl93LdH117jEKYl3Cm",
+      "title": "Essence (feat. Tems)",
+      "artists": [
+        "Wizkid",
+        "Tems"
+      ],
+      "isPlayable": true
+    }
+  ]
+}

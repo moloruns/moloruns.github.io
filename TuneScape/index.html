@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101719">
+  <meta name="description" content="Explore the space between genres. Discover music on a map and make a playlist of your own.">
+  <title>TuneScape — Find your next frequency</title>
+  <link rel="stylesheet" href="./src/styles.css">
+  <script type="module" src="./src/main.js"></script>
+</head>
+<body>
+  <a class="skip" href="#explore">Skip to music map</a>
+  <header class="app-header">
+    <a class="brand" href="./" aria-label="TuneScape home"><span class="brand-mark" aria-hidden="true">◉</span> TuneScape<span class="beta">EXPLORER</span></a>
+    <div class="header-actions"><span class="local-label">Your music, a little less familiar.</span><button id="open-import" class="primary">Import playlist</button></div>
+  </header>
+  <main id="explore">
+    <div class="intro"><div><p class="eyebrow">A different way to discover</p><h1>Follow your curiosity.</h1><p>Pick a place between genres. Find something worth keeping.</p></div><div class="catalog-note"><strong id="catalog-count">112</strong><span>demo entries<br>provisional genre tags</span></div></div>
+    <section class="getting-started" aria-labelledby="start-heading">
+      <div><h2 id="start-heading">Start exploring</h2><p>Try demo songs or import Spotify. Choose <strong>Explore two genres</strong> for a specific blend, or click the landscape for discoveries. Use <strong>+ Add</strong> to keep a favorite.</p><div class="start-actions"><button id="start-sample">Try demo songs</button><button data-open-import="true">Import Spotify</button></div></div>
+      <div><h3>Explore your collection</h3><p>Demo songs have broad tags only. Import tagged songs or use <strong>Edit song styles</strong> in your collection, then select a tagged song and press <strong>+ twice</strong> for subgenre names. Style filters explore saved songs; discoveries use the broad-genre demo catalog.</p></div>
+    </section>
+    <div id="notice" class="notice" role="status" hidden></div>
+    <div class="workspace">
+      <aside id="map-sidebar" class="side-panel" aria-label="Map details, discoveries and playlist">
+        <div class="sidebar-heading"><h2>Explore &amp; listen</h2><button id="close-sidebar" aria-label="Close sidebar">×</button></div>
+    <section id="selected-track" class="selected-track" aria-live="polite" hidden></section>
+        <section id="player-panel" hidden aria-label="Spotify player"><div class="player-heading"><strong id="player-title"></strong><button id="close-player">Stop player</button></div><div id="spotify-player"></div><p class="subtle">Spotify controls playback availability. Sign-in or previews may apply.</p></section>
+        <details class="map-options"><summary>Map controls &amp; filters</summary>
+        <div class="style-filters" role="group" aria-labelledby="style-filter-label">
+          <label id="style-filter-label" for="style-filter">Styles &amp; subgenres</label>
+          <div class="style-filter-row"><select id="style-filter" aria-describedby="style-filter-status"></select><button id="clear-styles" hidden>Clear styles</button></div>
+          <div id="active-styles" class="style-chips" aria-label="Selected style filters"></div>
+          <label class="checkbox-label"><input id="include-artist-styles" type="checkbox" checked> Include artist estimates</label>
+          <label class="checkbox-label"><input id="subgenre-placement" type="checkbox" checked> Use subgenres for landscape placement</label>
+          <p id="style-filter-status" class="subtle" role="status"></p>
+          <p id="terrain-status" class="subtle" role="status"></p>
+        </div>
+        <div class="map-bottom"><p id="map-help">Different genre mixtures can overlap here. Choose two genres above the map to explore a specific blend.</p><div class="quick-explore"><button data-blend="jazz,hiphop">Jazz + hip-hop</button><button data-blend="rock,electronic">Rock + electronic</button><button data-blend="hiphop,electronic">Hip-hop + electronic</button><button data-blend="jazz,funk">Jazz + funk</button><button data-blend="afro,pop">Afrobeat / Afrobeats + pop</button><button id="random-place">Surprise me</button></div></div>
+        <details class="location-controls"><summary>Choose a location with keyboard controls</summary><div><label><span id="horizontal-label">Horizontal position</span><input id="location-x" type="range" min="0" max="100" value="36"></label><label><span id="vertical-label">Vertical position</span><input id="location-y" type="range" min="0" max="100" value="20"></label><button id="explore-location">Explore location</button></div></details>
+</details>
+        <div class="panel-tabs"><button id="discover-tab" aria-pressed="true">Discover</button><button id="playlist-tab" aria-pressed="false">My playlist <span id="playlist-count"></span></button></div>
+        <section id="discover-panel" aria-labelledby="discovery-heading"><p class="eyebrow">Your selected neighborhood</p><h2 id="discovery-heading">Between the familiar.</h2><div id="blend-labels" class="blend-labels"></div><button id="pair-from-map">Choose a different genre blend here</button><p id="discovery-context" class="subtle"></p><div id="recommendations"></div></section>
+        <section id="playlist-panel" hidden><div class="playlist-heading"><h2>Your collection</h2><div class="collection-exports"><button id="export-playlist">Export CSV</button><button id="export-styles">Export song tags</button></div></div><p class="subtle">Saved on this browser. Additions stay in TuneScape.</p><input id="playlist-search" type="search" placeholder="Find a song or artist" aria-label="Filter your playlist"><button id="clear-collection-filters" hidden>Clear search and styles</button><p id="collection-status" class="subtle" role="status"></p><button id="find-tags">Find missing tags</button><button id="stop-tags" hidden>Stop genre lookup</button><p id="genre-status" class="subtle" role="status">Find genres using Spotify and stats.fm artist tags, then matching Apple catalog entries. Artist estimates may not describe every recording.</p><div id="playlist-list"></div><button id="load-sample">Add sample songs</button></section>
+      </aside>
+      <section class="map-section" aria-labelledby="map-heading">
+        <div class="map-toolbar"><div><h2 id="map-heading">Your soundscape</h2><span id="map-count" class="subtle"></span></div><button id="toggle-sidebar" aria-controls="map-sidebar" aria-expanded="true">☰ Sidebar</button><div class="segmented" aria-label="Map view"><button id="landscape-view" aria-pressed="true">Landscape</button><button id="analysis-view" aria-pressed="false">Two genres</button></div></div>
+        <form id="blend-controls" class="blend-controls" aria-label="Discover a blend of two genres">
+          <div class="blend-intro"><strong>Explore two genres</strong><span class="subtle">Choose a pair directly, wherever they sit on the landscape.</span></div>
+          <div id="axes-controls" class="axes-controls"><label>First genre <select id="x-axis"></select></label><label>Second genre <select id="y-axis"></select></label></div>
+          <label class="blend-balance">Balance <output id="blend-balance-label" for="blend-balance"></output><input id="blend-balance" type="range" min="0" max="100" value="50" step="10" aria-describedby="blend-help"></label>
+          <button type="submit" class="primary">Explore blend</button>
+          <p id="blend-help" class="subtle">Balance sets the next search. Results use these two genre weights; other song influences can differ.</p>
+        </form>
+        <div class="map-wrap"><svg id="music-map" tabindex="0" viewBox="0 0 1000 700" role="group" aria-labelledby="map-title map-desc"><title id="map-title">Interactive music map</title><desc id="map-desc">Click an empty location to discover music. Use the location controls in the sidebar as a keyboard alternative. Songs are also available in the playlist list.</desc></svg><div class="zoom-controls"><button id="zoom-out" aria-label="Zoom out">−</button><button id="zoom-reset">Reset</button><button id="zoom-in" aria-label="Zoom in">+</button></div><div class="map-caption"><span class="legend-filled"></span> In your playlist <span class="legend-outline"></span> Discovery catalog</div></div>
+      </section>
+
+    </div>
+
+    <footer><p>Music has blurry borders. This map is a starting point.</p><button id="open-about">How the map works</button><button id="export-ratings">Export your fit ratings</button><a href="./LISTENING_REVIEW.csv" download>Listening review worksheet</a></footer>
+  </main>
+  <dialog id="style-dialog" aria-labelledby="style-editor-heading">
+    <div class="dialog-heading"><h2 id="style-editor-heading">Tag this song</h2><button data-close="style-dialog" aria-label="Close song style editor">×</button></div>
+    <p id="style-song-name"></p>
+    <form id="song-style-form">
+      <label for="song-style-input">Your song styles, separated by commas</label>
+      <textarea id="song-style-input" rows="3" maxlength="2000" placeholder="e.g. jazz rap, experimental hip hop" aria-describedby="style-editor-help"></textarea>
+      <p id="style-editor-help" class="subtle">Your labels replace source suggestions for filtering and subgenre placement. Saving a blank list clears its suggested styles. Editing tags can move songs and reshape the collection's contours; broad genre weights stay the same. Saved only in this browser.</p>
+      <p id="style-editor-error" role="alert"></p>
+      <div class="style-editor-actions"><button type="submit" class="primary">Save song styles</button><button id="reset-song-styles" type="button">Use source suggestions</button></div>
+    </form>
+    <details><summary>Original source styles</summary><p id="style-source-evidence" class="subtle"></p></details>
+  </dialog>
+  <dialog id="import-dialog" aria-labelledby="import-heading"><div class="dialog-heading"><h2 id="import-heading">Bring your music along.</h2><button data-close="import-dialog" aria-label="Close import dialog">×</button></div><p>Connect Spotify to copy a playlist into this browser. Adding or removing songs here does not change Spotify.</p><div class="provider-buttons"><button id="connect-spotify">Connect Spotify</button></div><p id="provider-status" class="subtle" role="status">Checking connection setup…</p><div id="provider-playlists"></div><p id="import-genre-status" class="subtle" role="status"></p><button id="import-stop-tags" hidden>Stop genre lookup</button><hr><h3>Paste a track list</h3><p class="subtle">Use <code>artist,title</code> CSV or <code>Artist — Title</code>, one song per line. Text import currently matches the demo catalog.</p><label for="track-input">Songs to import</label><textarea id="track-input" rows="5" placeholder="Nujabes,Feather&#10;Radiohead,Everything in Its Right Place"></textarea><label class="file-label">Or choose a CSV/text file <input id="track-file" type="file" accept=".csv,.txt,text/plain,text/csv"></label><button id="import-text" class="primary">Import songs</button><div id="import-summary" role="status"></div></dialog>
+  <dialog id="about-dialog" aria-labelledby="about-heading"><div class="dialog-heading"><h2 id="about-heading">A map, with room for uncertainty.</h2><button data-close="about-dialog" aria-label="Close explanation">×</button></div><p>Each song has relative genre weights. Broad genre weights place it between fixed genre anchors. With subgenre placement on, the landscape adds a local offset based on its style difference from the tagged profiles in your collection. A click describes a desired mixture; recommendations compare all supported genre weights and require evidence for each substantial part of that mixture.</p><p>Funk has its own region. Afrobeat and Afrobeats share a region, while their source labels stay distinct. Provisional tag mappings blend Afrobeat toward Jazz and Funk, and Afrobeats toward Pop and Hip-hop; other supplied tags adjust the mixture. Indie rock, indie pop and indie folk stay within Rock, Pop and Folk. These are genre-label estimates, not audio analysis.</p><p>Different mixtures can share a position, especially when genres are far apart. Clicking near a song may describe a different mixture from that song's tags. Read the selected neighborhood's weights, or choose Explore two genres for a direct blend. The blend controls and preset buttons use the two chosen weights, not the space between genre anchors.</p><p>The axes view compares only the two displayed genre weights. Other genres can still differ. Small overlap offsets (at most 3.3 pixels) help separate markers and never affect similarity or contours.</p><p>Demo annotations use a primary genre. Secondary genres require a linked song reference. Supported blends use a coarse map convention: 60% primary, with 40% shared across secondary genres. These are curated choices, not measured audio percentages or probabilities. A high tag match does not guarantee that you will like a song. Sparse regions may have no suitable matches.</p><p>Styles &amp; subgenres filters show collection songs with every selected label. Artist estimates can be excluded; they describe artist profiles and may not fit a particular song. Your song tags override suggestions for filtering, including a deliberately empty tag list. These labels update subgenre placement while preserving broad genre weights. Subgenre discovery outside your collection is not available yet.</p><p>Each distinct subgenre tag has equal influence; tags are not weighted by audio analysis. Subgenre distance compares a song’s unique style tags with the average tagged profile in each broad genre, weighted by the song’s broad mixture. A larger difference places it farther from its broad position; blends retain their between-region starting point. Direction summarizes tag variation in two dimensions, so some different profiles can overlap. At least two tagged collection songs are needed in a region; missing styles contribute no evidence of typicality. The profiles and their orientation can change when you edit or add songs. Artist estimates follow the inclusion checkbox.</p><p>Contour lines follow the concentration of visible collection songs at their mapped positions. Higher levels are relative to each region’s own peak; they are not comparable probabilities across genres. Discovery catalog songs do not shape your collection’s terrain. Filtering hides points and updates contours without refitting positions. Landscape clicks still search the broad demo catalog, not subgenres.</p><p>Fit ratings record your judgment about how a recommendation fits the selected genres. No regression model has been trained. This version focuses on genres and subgenres.</p><p>Spotify import copies songs to this browser. Missing genres are checked through Spotify and stats.fm artist tags, followed by Apple’s public catalog through the backend; no Apple Music account is needed. Artist tags describe artist profiles, not each recording. Apple catalog matches compare title, artist credits and duration when available; they remain estimates. Unsupported or missing genres stay unknown. Listening links marked “search” may show multiple recordings.</p></dialog>
+</body>
+</html>

@@ -1,0 +1,1484 @@
+{
+  "checkedAt": "2026-12-02",
+  "method": "Public stats.fm search and Spotify album/track pages supplied candidates. Every selected ID was fetched from the Spotify public embed; only title, artist, ID and playability fields were retained. No audio listening or signed-in playback was performed. These are explicit demo playback selections, including named classical performers and versions; genre weights are unchanged.",
+  "checked": 104,
+  "reportedPlayable": 104,
+  "records": [
+    {
+      "id": "demo-001",
+      "catalogTitle": "So What",
+      "catalogArtist": "Miles Davis",
+      "spotifyId": "4vLYewWIvqHfKtJDk8c8tq",
+      "title": "So What (feat. John Coltrane, Cannonball Adderley & Bill Evans)",
+      "artists": [
+        "Miles Davis",
+        "John Coltrane",
+        "Cannonball Adderley",
+        "Bill Evans"
+      ],
+      "isPlayable": true,
+      "playabilityReason": "PLAYABLE",
+      "checkedAt": "2026-12-02",
+      "source": "https://open.spotify.com/embed/track/4vLYewWIvqHfKtJDk8c8tq"
+    },
+    {
+      "id": "demo-002",
+      "catalogTitle": "Take Five",
+      "catalogArtist": "The Dave Brubeck Quartet",
+      "spotifyId": "1YQWosTIljIvxAgHWTp7KP",
+      "title": "Take Five",
+      "artists": [
+        "The Dave Brubeck Quartet"
+      ],
+      "isPlayable": true,
+      "playabilityReason": "PLAYABLE",
+      "checkedAt": "2026-12-02",
+      "source": "https://open.spotify.com/embed/track/1YQWosTIljIvxAgHWTp7KP"
+    },
+    {
+      "id": "demo-003",
+      "catalogTitle": "My Favorite Things",
+      "catalogArtist": "John Coltrane",
+      "spotifyId": "2JOEPbuwVf0nafGnMSVEhH",
+      "title": "My Favorite Things",
+      "artists": [
+        "John Coltrane"
+      ],
+      "isPlayable": true,
+      "playabilityReason": "PLAYABLE",
+      "checkedAt": "2026-12-02",
+      "source": "https://open.spotify.com/embed/track/2JOEPbuwVf0nafGnMSVEhH"
+    },
+    {
+      "id": "demo-004",
+      "catalogTitle": "Cantaloupe Island",
+      "catalogArtist": "Herbie Hancock",
+      "spotifyId": "0sCeNwt8xRCMR4NhKpMyBe",
+      "title": "Cantaloupe Island - Remastered 1999/Rudy Van Gelder Edition",
+      "artists": [
+        "Herbie Hancock"
+      ],
+      "isPlayable": true,
+      "playabilityReason": "PLAYABLE",
+      "checkedAt": "2026-12-02",
+      "source": "https://open.spotify.com/embed/track/0sCeNwt8xRCMR4NhKpMyBe"
+    },
+    {
+      "id": "demo-005",
+      "catalogTitle": "Blue in Green",
+      "catalogArtist": "Miles Davis",
+      "spotifyId": "5Q427qiOu3zUMjgUrTdIR9",
+      "title": "Blue In Green",
+      "artists": [
+        "Miles Davis"
+      ],
+      "isPlayable": true,
+      "playabilityReason": "PLAYABLE",
+      "checkedAt": "2026-12-02",
+      "source": "https://open.spotify.com/embed/track/5Q427qiOu3zUMjgUrTdIR9"
+    },
+    {
+      "id": "demo-006",
+      "catalogTitle": "Waltz for Debby",
+      "catalogArtist": "Bill Evans Trio",
+      "spotifyId": "1wwhCPdezntYYI3rkyQehy",
+      "title": "Waltz For Debby - Live At The Village Vanguard, New York / 1961 / Take 2",
+      "artists": [
+        "Bill Evans Trio"
+      ],
+      "isPlayable": true,
+      "playabilityReason": "PLAYABLE",
+      "checkedAt": "2026-12-02",
+      "source": "https://open.spotify.com/embed/track/1wwhCPdezntYYI3rkyQehy"
+    },
+    {
+      "id": "demo-007",
+      "catalogTitle": "N.Y. State of Mind",
+      "catalogArtist": "Nas",
+      "spotifyId": "0trHOzAhNpGCsGBEu7dOJo",
+      "title": "N.Y. State of Mind",
+      "artists": [
+        "Nas"
+      ],
+      "isPlayable": true,
+      "playabilityReason": "PLAYABLE",
+      "checkedAt": "2026-12-02",
+      "source": "https://open.spotify.com/embed/track/0trHOzAhNpGCsGBEu7dOJo"
+    },
+    {
+      "id": "demo-008",
+      "catalogTitle": "C.R.E.A.M.",
+      "catalogArtist": "Wu-Tang Clan",
+      "spotifyId": "3jHZx2k01yG58oiph5fWxQ",
+      "title": "C.R.E.A.M.",
+      "artists": [
+        "Wu-Tang Clan"
+      ],
+      "isPlayable": true,
+      "playabilityReason": "PLAYABLE",
+      "checkedAt": "2026-12-02",
+      "source": "https://open.spotify.com/embed/track/3jHZx2k01yG58oiph5fWxQ"
+    },
+    {
+      "id": "demo-009",
+      "catalogTitle": "Ms. Jackson",
+      "catalogArtist": "OutKast",
+      "spotifyId": "6NaAJpVP9tj0xwELbASFyk",
+      "title": "Ms. Jackson",
+      "artists": [
+        "Outkast"
+      ],
+      "isPlayable": true,
+      "playabilityReason": "PLAYABLE",
+      "checkedAt": "2026-12-02",
+      "source": "https://open.spotify.com/embed/track/6NaAJpVP9tj0xwELbASFyk"
+    },
+    {
+      "id": "demo-010",
+      "catalogTitle": "Alright",
+      "catalogArtist": "Kendrick Lamar",
+      "spotifyId": "3iVcZ5G6tvkXZkZKlMpIUs",
+      "title": "Alright",
+      "artists": [
+        "Kendrick Lamar"
+      ],
+      "isPlayable": true,
+      "playabilityReason": "PLAYABLE",
+      "checkedAt": "2026-12-02",
+      "source": "https://open.spotify.com/embed/track/3iVcZ5G6tvkXZkZKlMpIUs"
+    },
+    {
+      "id": "demo-011",
+      "catalogTitle": "Doo Wop (That Thing)",
+      "catalogArtist": "Lauryn Hill",
+      "spotifyId": "41Vs28E6Es3QdxIRqDnBv1",
+      "title": "Doo Wop (That Thing)",
+      "artists": [
+        "Ms. Lauryn Hill"
+      ],
+      "isPlayable": true,
+      "playabilityReason": "PLAYABLE",
+      "checkedAt": "2026-12-02",
+      "source": "https://open.spotify.com/embed/track/41Vs28E6Es3QdxIRqDnBv1"
+    },
+    {
+      "id": "demo-012",
+      "catalogTitle": "Electric Relaxation",
+      "catalogArtist": "A Tribe Called Quest",
+      "spotifyId": "32WDVNZXIAuu7EqncTTKjH",
+      "title": "Electric Relaxation",
+      "artists": [
+        "A Tribe Called Quest"
+      ],
+      "isPlayable": true,
+      "playabilityReason": "PLAYABLE",
+      "checkedAt": "2026-12-02",
+      "source": "https://open.spotify.com/embed/track/32WDVNZXIAuu7EqncTTKjH"
+    },
+    {
+      "id": "demo-013",
+      "catalogTitle": "A Change Is Gonna Come",
+      "catalogArtist": "Sam Cooke",
+      "spotifyId": "0D0NwBMfJPoh1sZ61p5Fot",
+      "title": "A Change Is Gonna Come",
+      "artists": [
+        "Sam Cooke"
+      ],
+      "isPlayable": true,
+      "playabilityReason": "PLAYABLE",
+      "checkedAt": "2026-12-02",
+      "source": "https://open.spotify.com/embed/track/0D0NwBMfJPoh1sZ61p5Fot"
+    },
+    {
+      "id": "demo-014",
+      "catalogTitle": "Respect",
+      "catalogArtist": "Aretha Franklin",
+      "spotifyId": "7yxAD21PULC0oq5yIaXcjm",
+      "title": "Respect",
+      "artists": [
+        "Aretha Franklin"
+      ],
+      "isPlayable": true,
+      "playabilityReason": "PLAYABLE",
+      "checkedAt": "2026-12-02",
+      "source": "https://open.spotify.com/embed/track/7yxAD21PULC0oq5yIaXcjm"
+    },
+    {
+      "id": "demo-015",
+      "catalogTitle": "What’s Going On",
+      "catalogArtist": "Marvin Gaye",
+      "spotifyId": "3Um9toULmYFGCpvaIPFw7l",
+      "title": "What's Going On",
+      "artists": [
+        "Marvin Gaye"
+      ],
+      "isPlayable": true,
+      "playabilityReason": "PLAYABLE",
+      "checkedAt": "2026-12-02",
+      "source": "https://open.spotify.com/embed/track/3Um9toULmYFGCpvaIPFw7l"
+    },
+    {
+      "id": "demo-016",
+      "catalogTitle": "On & On",
+      "catalogArtist": "Erykah Badu",
+      "spotifyId": "0tNuJpBgtE65diL6Q8Q7fI",
+      "title": "On & On",
+      "artists": [
+        "Erykah Badu"
+      ],
+      "isPlayable": true,
+      "playabilityReason": "PLAYABLE",
+      "checkedAt": "2026-12-02",
+      "source": "https://open.spotify.com/embed/track/0tNuJpBgtE65diL6Q8Q7fI"
+    },
+    {
+      "id": "demo-017",
+      "catalogTitle": "Untitled (How Does It Feel)",
+      "catalogArtist": "D’Angelo",
+      "spotifyId": "4oPNN7syJYSjzDhRerF966",
+      "title": "Untitled (How Does It Feel)",
+      "artists": [
+        "D'Angelo"
+      ],
+      "isPlayable": true,
+      "playabilityReason": "PLAYABLE",
+      "checkedAt": "2026-12-02",
+      "source": "https://open.spotify.com/embed/track/4oPNN7syJYSjzDhRerF966"
+    },
+    {
+      "id": "demo-018",
+      "catalogTitle": "Ordinary People",
+      "catalogArtist": "John Legend",
+      "spotifyId": "2ZA4uMlSZjaoWGFqP1tsLI",
+      "title": "Ordinary People",
+      "artists": [
+        "John Legend"
+      ],
+      "isPlayable": true,
+      "playabilityReason": "PLAYABLE",
+      "checkedAt": "2026-12-02",
+      "source": "https://open.spotify.com/embed/track/2ZA4uMlSZjaoWGFqP1tsLI"
+    },
+    {
+      "id": "demo-019",
+      "catalogTitle": "Dancing Queen",
+      "catalogArtist": "ABBA",
+      "spotifyId": "2ATDkfqprlNNe9mYWodgdc",
+      "title": "Dancing Queen",
+      "artists": [
+        "ABBA"
+      ],
+      "isPlayable": true,
+      "playabilityReason": "PLAYABLE",
+      "checkedAt": "2026-12-02",
+      "source": "https://open.spotify.com/embed/track/2ATDkfqprlNNe9mYWodgdc"
+    },
+    {
+      "id": "demo-020",
+      "catalogTitle": "Billie Jean",
+      "catalogArtist": "Michael Jackson",
+      "spotifyId": "7J1uxwnxfQLu4APicE5Rnj",
+      "title": "Billie Jean",
+      "artists": [
+        "Michael Jackson"
+      ],
+      "isPlayable": true,
+      "playabilityReason": "PLAYABLE",
+      "checkedAt": "2026-12-02",
+      "source": "https://open.spotify.com/embed/track/7J1uxwnxfQLu4APicE5Rnj"
+    },
+    {
+      "id": "demo-021",
+      "catalogTitle": "Shake It Off",
+      "catalogArtist": "Taylor Swift",
+      "spotifyId": "0cqRj7pUJDkTCEsJkx8snD",
+      "title": "Shake It Off",
+      "artists": [
+        "Taylor Swift"
+      ],
+      "isPlayable": true,
+      "playabilityReason": "PLAYABLE",
+      "checkedAt": "2026-12-02",
+      "source": "https://open.spotify.com/embed/track/0cqRj7pUJDkTCEsJkx8snD"
+    },
+    {
+      "id": "demo-022",
+      "catalogTitle": "Levitating",
+      "catalogArtist": "Dua Lipa",
+      "spotifyId": "39LLxExYz6ewLAcYrzQQyP",
+      "title": "Levitating",
+      "artists": [
+        "Dua Lipa"
+      ],
+      "isPlayable": true,
+      "playabilityReason": "PLAYABLE",
+      "checkedAt": "2026-12-02",
+      "source": "https://open.spotify.com/embed/track/39LLxExYz6ewLAcYrzQQyP"
+    },
+    {
+      "id": "demo-023",
+      "catalogTitle": "Blinding Lights",
+      "catalogArtist": "The Weeknd",
+      "spotifyId": "0VjIjW4GlUZAMYd2vXMi3b",
+      "title": "Blinding Lights",
+      "artists": [
+        "The Weeknd"
+      ],
+      "isPlayable": true,
+      "playabilityReason": "PLAYABLE",
+      "checkedAt": "2026-12-02",
+      "source": "https://open.spotify.com/embed/track/0VjIjW4GlUZAMYd2vXMi3b"
+    },
+    {
+      "id": "demo-024",
+      "catalogTitle": "Royals",
+      "catalogArtist": "Lorde",
+      "spotifyId": "2IuepwvMuaTlNN0DSgVsCg",
+      "title": "Royals",
+      "artists": [
+        "Lorde"
+      ],
+      "isPlayable": true,
+      "playabilityReason": "PLAYABLE",
+      "checkedAt": "2026-12-02",
+      "source": "https://open.spotify.com/embed/track/2IuepwvMuaTlNN0DSgVsCg"
+    },
+    {
+      "id": "demo-025",
+      "catalogTitle": "Come Together",
+      "catalogArtist": "The Beatles",
+      "spotifyId": "06wjCcWLZMNwScbHvS3Ui3",
+      "title": "Come Together",
+      "artists": [
+        "The Beatles"
+      ],
+      "isPlayable": true,
+      "playabilityReason": "PLAYABLE",
+      "checkedAt": "2026-12-02",
+      "source": "https://open.spotify.com/embed/track/06wjCcWLZMNwScbHvS3Ui3"
+    },
+    {
+      "id": "demo-026",
+      "catalogTitle": "Dreams",
+      "catalogArtist": "Fleetwood Mac",
+      "spotifyId": "1lbXEepatjRVjoG8pZMtdp",
+      "title": "Dreams",
+      "artists": [
+        "Fleetwood Mac"
+      ],
+      "isPlayable": true,
+      "playabilityReason": "PLAYABLE",
+      "checkedAt": "2026-12-02",
+      "source": "https://open.spotify.com/embed/track/1lbXEepatjRVjoG8pZMtdp"
+    },
+    {
+      "id": "demo-027",
+      "catalogTitle": "Everlong",
+      "catalogArtist": "Foo Fighters",
+      "spotifyId": "5UWwZ5lm5PKu6eKsHAGxOk",
+      "title": "Everlong",
+      "artists": [
+        "Foo Fighters"
+      ],
+      "isPlayable": true,
+      "playabilityReason": "PLAYABLE",
+      "checkedAt": "2026-12-02",
+      "source": "https://open.spotify.com/embed/track/5UWwZ5lm5PKu6eKsHAGxOk"
+    },
+    {
+      "id": "demo-028",
+      "catalogTitle": "Breathe (In the Air)",
+      "catalogArtist": "Pink Floyd",
+      "spotifyId": "2ctvdKmETyOzPb2GiJJT53",
+      "title": "Breathe (In the Air)",
+      "artists": [
+        "Pink Floyd"
+      ],
+      "isPlayable": true,
+      "playabilityReason": "PLAYABLE",
+      "checkedAt": "2026-12-02",
+      "source": "https://open.spotify.com/embed/track/2ctvdKmETyOzPb2GiJJT53"
+    },
+    {
+      "id": "demo-029",
+      "catalogTitle": "Seven Nation Army",
+      "catalogArtist": "The White Stripes",
+      "spotifyId": "3dPQuX8Gs42Y7b454ybpMR",
+      "title": "Seven Nation Army",
+      "artists": [
+        "The White Stripes"
+      ],
+      "isPlayable": true,
+      "playabilityReason": "PLAYABLE",
+      "checkedAt": "2026-12-02",
+      "source": "https://open.spotify.com/embed/track/3dPQuX8Gs42Y7b454ybpMR"
+    },
+    {
+      "id": "demo-030",
+      "catalogTitle": "Reckoner",
+      "catalogArtist": "Radiohead",
+      "spotifyId": "56Z7hbyMrndw1naxb6I5Oi",
+      "title": "Reckoner",
+      "artists": [
+        "Radiohead"
+      ],
+      "isPlayable": true,
+      "playabilityReason": "PLAYABLE",
+      "checkedAt": "2026-12-02",
+      "source": "https://open.spotify.com/embed/track/56Z7hbyMrndw1naxb6I5Oi"
+    },
+    {
+      "id": "demo-031",
+      "catalogTitle": "Windowlicker",
+      "catalogArtist": "Aphex Twin",
+      "spotifyId": "2QRudsl24eh6FJcTmu8k2e",
+      "title": "Windowlicker",
+      "artists": [
+        "Aphex Twin"
+      ],
+      "isPlayable": true,
+      "playabilityReason": "PLAYABLE",
+      "checkedAt": "2026-12-02",
+      "source": "https://open.spotify.com/embed/track/2QRudsl24eh6FJcTmu8k2e"
+    },
+    {
+      "id": "demo-032",
+      "catalogTitle": "Roygbiv",
+      "catalogArtist": "Boards of Canada",
+      "spotifyId": "5Hf2h59YLInKlic7ooWZVd",
+      "title": "Roygbiv",
+      "artists": [
+        "Boards of Canada"
+      ],
+      "isPlayable": true,
+      "playabilityReason": "PLAYABLE",
+      "checkedAt": "2026-12-02",
+      "source": "https://open.spotify.com/embed/track/5Hf2h59YLInKlic7ooWZVd"
+    },
+    {
+      "id": "demo-033",
+      "catalogTitle": "Around the World",
+      "catalogArtist": "Daft Punk",
+      "spotifyId": "1pKYYY0dkg23sQQXi0Q5zN",
+      "title": "Around the World",
+      "artists": [
+        "Daft Punk"
+      ],
+      "isPlayable": true,
+      "playabilityReason": "PLAYABLE",
+      "checkedAt": "2026-12-02",
+      "source": "https://open.spotify.com/embed/track/1pKYYY0dkg23sQQXi0Q5zN"
+    },
+    {
+      "id": "demo-034",
+      "catalogTitle": "Archangel",
+      "catalogArtist": "Burial",
+      "spotifyId": "5kadOt1O3LrIV46dns9v7u",
+      "title": "Archangel",
+      "artists": [
+        "Burial"
+      ],
+      "isPlayable": true,
+      "playabilityReason": "PLAYABLE",
+      "checkedAt": "2026-12-02",
+      "source": "https://open.spotify.com/embed/track/5kadOt1O3LrIV46dns9v7u"
+    },
+    {
+      "id": "demo-035",
+      "catalogTitle": "Open Eye Signal",
+      "catalogArtist": "Jon Hopkins",
+      "spotifyId": "5aBdWL4ud0ovtDJIJGQLdc",
+      "title": "Open Eye Signal",
+      "artists": [
+        "Jon Hopkins"
+      ],
+      "isPlayable": true,
+      "playabilityReason": "PLAYABLE",
+      "checkedAt": "2026-12-02",
+      "source": "https://open.spotify.com/embed/track/5aBdWL4ud0ovtDJIJGQLdc"
+    },
+    {
+      "id": "demo-036",
+      "catalogTitle": "A Walk",
+      "catalogArtist": "Tycho",
+      "spotifyId": "0sQNqu37YQQSI3K0ueswyA",
+      "title": "A Walk",
+      "artists": [
+        "Tycho"
+      ],
+      "isPlayable": true,
+      "playabilityReason": "PLAYABLE",
+      "checkedAt": "2026-12-02",
+      "source": "https://open.spotify.com/embed/track/0sQNqu37YQQSI3K0ueswyA"
+    },
+    {
+      "id": "demo-037",
+      "catalogTitle": "Pink Moon",
+      "catalogArtist": "Nick Drake",
+      "spotifyId": "3NGEjO3hGOdzEZUOhXsOtQ",
+      "title": "Pink Moon",
+      "artists": [
+        "Nick Drake"
+      ],
+      "isPlayable": true,
+      "playabilityReason": "PLAYABLE",
+      "checkedAt": "2026-12-02",
+      "source": "https://open.spotify.com/embed/track/3NGEjO3hGOdzEZUOhXsOtQ"
+    },
+    {
+      "id": "demo-038",
+      "catalogTitle": "River",
+      "catalogArtist": "Joni Mitchell",
+      "spotifyId": "0DAmSYQW9kq9gQNDI002KP",
+      "title": "River",
+      "artists": [
+        "Joni Mitchell"
+      ],
+      "isPlayable": true,
+      "playabilityReason": "PLAYABLE",
+      "checkedAt": "2026-12-02",
+      "source": "https://open.spotify.com/embed/track/0DAmSYQW9kq9gQNDI002KP"
+    },
+    {
+      "id": "demo-039",
+      "catalogTitle": "Suzanne",
+      "catalogArtist": "Leonard Cohen",
+      "spotifyId": "4jiM2fAXVOxl4DAx3wraFx",
+      "title": "Suzanne",
+      "artists": [
+        "Leonard Cohen"
+      ],
+      "isPlayable": true,
+      "playabilityReason": "PLAYABLE",
+      "checkedAt": "2026-12-02",
+      "source": "https://open.spotify.com/embed/track/4jiM2fAXVOxl4DAx3wraFx"
+    },
+    {
+      "id": "demo-040",
+      "catalogTitle": "Holocene",
+      "catalogArtist": "Bon Iver",
+      "spotifyId": "35KiiILklye1JRRctaLUb4",
+      "title": "Holocene",
+      "artists": [
+        "Bon Iver"
+      ],
+      "isPlayable": true,
+      "playabilityReason": "PLAYABLE",
+      "checkedAt": "2026-12-02",
+      "source": "https://open.spotify.com/embed/track/35KiiILklye1JRRctaLUb4"
+    },
+    {
+      "id": "demo-041",
+      "catalogTitle": "Should Have Known Better",
+      "catalogArtist": "Sufjan Stevens",
+      "spotifyId": "3AyuigFWbuirWHvidbMz8O",
+      "title": "Should Have Known Better",
+      "artists": [
+        "Sufjan Stevens"
+      ],
+      "isPlayable": true,
+      "playabilityReason": "PLAYABLE",
+      "checkedAt": "2026-12-02",
+      "source": "https://open.spotify.com/embed/track/3AyuigFWbuirWHvidbMz8O"
+    },
+    {
+      "id": "demo-042",
+      "catalogTitle": "The Times They Are A-Changin’",
+      "catalogArtist": "Bob Dylan",
+      "spotifyId": "0hkJKlDKyBvPiJc7rNKVtI",
+      "title": "THE TIMES THEY ARE A-CHANGIN’",
+      "artists": [
+        "Bob Dylan"
+      ],
+      "isPlayable": true,
+      "playabilityReason": "PLAYABLE",
+      "checkedAt": "2026-12-02",
+      "source": "https://open.spotify.com/embed/track/0hkJKlDKyBvPiJc7rNKVtI"
+    },
+    {
+      "id": "demo-043",
+      "catalogTitle": "Clair de lune",
+      "catalogArtist": "Claude Debussy",
+      "spotifyId": "6kf7ZCJjEbjZXikivKOsvJ",
+      "title": "Clair de lune",
+      "artists": [
+        "Claude Debussy",
+        "Alexis Weissenberg"
+      ],
+      "isPlayable": true,
+      "playabilityReason": "PLAYABLE",
+      "checkedAt": "2026-12-02",
+      "source": "https://open.spotify.com/embed/track/6kf7ZCJjEbjZXikivKOsvJ"
+    },
+    {
+      "id": "demo-044",
+      "catalogTitle": "Gymnopédie No. 1",
+      "catalogArtist": "Erik Satie",
+      "spotifyId": "5NGtFXVpXSvwunEIGeviY3",
+      "title": "Gymnopédie No. 1",
+      "artists": [
+        "Erik Satie",
+        "Philippe Entremont"
+      ],
+      "isPlayable": true,
+      "playabilityReason": "PLAYABLE",
+      "checkedAt": "2026-12-02",
+      "source": "https://open.spotify.com/embed/track/5NGtFXVpXSvwunEIGeviY3"
+    },
+    {
+      "id": "demo-045",
+      "catalogTitle": "Spiegel im Spiegel",
+      "catalogArtist": "Arvo Pärt",
+      "spotifyId": "58i6YHZ4xZtxwGMhWVOWFD",
+      "title": "Spiegel im Spiegel",
+      "artists": [
+        "Arvo Pärt",
+        "Duo Gazzana"
+      ],
+      "isPlayable": true,
+      "playabilityReason": "PLAYABLE",
+      "checkedAt": "2026-12-02",
+      "source": "https://open.spotify.com/embed/track/58i6YHZ4xZtxwGMhWVOWFD"
+    },
+    {
+      "id": "demo-046",
+      "catalogTitle": "On the Nature of Daylight",
+      "catalogArtist": "Max Richter",
+      "spotifyId": "56oReVXIfUO9xkX7pHmEU0",
+      "title": "On the Nature of Daylight",
+      "artists": [
+        "Max Richter",
+        "Louisa Fuller",
+        "Natalia Bonner",
+        "John Metcalfe",
+        "Philip Sheppard",
+        "Chris Worsey"
+      ],
+      "isPlayable": true,
+      "playabilityReason": "PLAYABLE",
+      "checkedAt": "2026-12-02",
+      "source": "https://open.spotify.com/embed/track/56oReVXIfUO9xkX7pHmEU0"
+    },
+    {
+      "id": "demo-047",
+      "catalogTitle": "Metamorphosis One",
+      "catalogArtist": "Philip Glass",
+      "spotifyId": "5b6ZbVX3vNEdPem72o4r2T",
+      "title": "Metamorphosis one",
+      "artists": [
+        "Philip Glass",
+        "Branka Parlić"
+      ],
+      "isPlayable": true,
+      "playabilityReason": "PLAYABLE",
+      "checkedAt": "2026-12-02",
+      "source": "https://open.spotify.com/embed/track/5b6ZbVX3vNEdPem72o4r2T"
+    },
+    {
+      "id": "demo-048",
+      "catalogTitle": "Says",
+      "catalogArtist": "Nils Frahm",
+      "spotifyId": "5626KdflSKfeDK7RJQfSrE",
+      "title": "Says",
+      "artists": [
+        "Nils Frahm"
+      ],
+      "isPlayable": true,
+      "playabilityReason": "PLAYABLE",
+      "checkedAt": "2026-12-02",
+      "source": "https://open.spotify.com/embed/track/5626KdflSKfeDK7RJQfSrE"
+    },
+    {
+      "id": "demo-049",
+      "catalogTitle": "Feather",
+      "catalogArtist": "Nujabes",
+      "spotifyId": "5f4GxONfMbpqRBVVt9ekh9",
+      "title": "Feather",
+      "artists": [
+        "Nujabes",
+        "Cise Starr from CYNE",
+        "Akin from CYNE"
+      ],
+      "isPlayable": true,
+      "playabilityReason": "PLAYABLE",
+      "checkedAt": "2026-12-02",
+      "source": "https://open.spotify.com/embed/track/5f4GxONfMbpqRBVVt9ekh9"
+    },
+    {
+      "id": "demo-050",
+      "catalogTitle": "Luv(sic) pt3",
+      "catalogArtist": "Nujabes",
+      "spotifyId": "4xlpJ99yL9xYQtzG6c3hwk",
+      "title": "Luv(sic.) pt3 (feat. Shing02)",
+      "artists": [
+        "Nujabes",
+        "Shing02"
+      ],
+      "isPlayable": true,
+      "playabilityReason": "PLAYABLE",
+      "checkedAt": "2026-12-02",
+      "source": "https://open.spotify.com/embed/track/4xlpJ99yL9xYQtzG6c3hwk"
+    },
+    {
+      "id": "demo-051",
+      "catalogTitle": "T.R.O.Y. (They Reminisce Over You)",
+      "catalogArtist": "Pete Rock & C.L. Smooth",
+      "spotifyId": "70HR1M0sDqCZQ7UJ2xAvvr",
+      "title": "They Reminisce Over You",
+      "artists": [
+        "Pete Rock & C.L. Smooth"
+      ],
+      "isPlayable": true,
+      "playabilityReason": "PLAYABLE",
+      "checkedAt": "2026-12-02",
+      "source": "https://open.spotify.com/embed/track/70HR1M0sDqCZQ7UJ2xAvvr"
+    },
+    {
+      "id": "demo-052",
+      "catalogTitle": "Rebirth of Slick (Cool Like Dat)",
+      "catalogArtist": "Digable Planets",
+      "spotifyId": "26q6YTrXt9l8qshIveiTX9",
+      "title": "Rebirth Of Slick (Cool Like Dat)",
+      "artists": [
+        "Digable Planets"
+      ],
+      "isPlayable": true,
+      "playabilityReason": "PLAYABLE",
+      "checkedAt": "2026-12-02",
+      "source": "https://open.spotify.com/embed/track/26q6YTrXt9l8qshIveiTX9"
+    },
+    {
+      "id": "demo-053",
+      "catalogTitle": "Cantaloop (Flip Fantasia)",
+      "catalogArtist": "Us3",
+      "spotifyId": "7u6LEYwKn30ENoV23LK1vV",
+      "title": "Cantaloop (Flip Fantasia)",
+      "artists": [
+        "Us3",
+        "Rahsaan",
+        "Gerard Presencer"
+      ],
+      "isPlayable": true,
+      "playabilityReason": "PLAYABLE",
+      "checkedAt": "2026-12-02",
+      "source": "https://open.spotify.com/embed/track/7u6LEYwKn30ENoV23LK1vV"
+    },
+    {
+      "id": "demo-054",
+      "catalogTitle": "Midnight in a Perfect World",
+      "catalogArtist": "DJ Shadow",
+      "spotifyId": "1a9maLxqpx3cxjY1lTj62B",
+      "title": "Midnight In A Perfect World",
+      "artists": [
+        "DJ Shadow"
+      ],
+      "isPlayable": true,
+      "playabilityReason": "PLAYABLE",
+      "checkedAt": "2026-12-02",
+      "source": "https://open.spotify.com/embed/track/1a9maLxqpx3cxjY1lTj62B"
+    },
+    {
+      "id": "demo-055",
+      "catalogTitle": "Everything in Its Right Place",
+      "catalogArtist": "Radiohead",
+      "spotifyId": "5AiNZnMDCWwujIENPj9PV9",
+      "title": "Everything In Its Right Place",
+      "artists": [
+        "Radiohead"
+      ],
+      "isPlayable": true,
+      "playabilityReason": "PLAYABLE",
+      "checkedAt": "2026-12-02",
+      "source": "https://open.spotify.com/embed/track/5AiNZnMDCWwujIENPj9PV9"
+    },
+    {
+      "id": "demo-056",
+      "catalogTitle": "Teardrop",
+      "catalogArtist": "Massive Attack",
+      "spotifyId": "67Hna13dNDkZvBpTXRIaOJ",
+      "title": "Teardrop",
+      "artists": [
+        "Massive Attack",
+        "Elizabeth Fraser"
+      ],
+      "isPlayable": true,
+      "playabilityReason": "PLAYABLE",
+      "checkedAt": "2026-12-02",
+      "source": "https://open.spotify.com/embed/track/67Hna13dNDkZvBpTXRIaOJ"
+    },
+    {
+      "id": "demo-057",
+      "catalogTitle": "Roads",
+      "catalogArtist": "Portishead",
+      "spotifyId": "2sW8fmnISifQTRgnRrQTYW",
+      "title": "Roads",
+      "artists": [
+        "Portishead"
+      ],
+      "isPlayable": true,
+      "playabilityReason": "PLAYABLE",
+      "checkedAt": "2026-12-02",
+      "source": "https://open.spotify.com/embed/track/2sW8fmnISifQTRgnRrQTYW"
+    },
+    {
+      "id": "demo-058",
+      "catalogTitle": "Idioteque",
+      "catalogArtist": "Radiohead",
+      "spotifyId": "7xqeIdLJSf3bgmZ7vUvHrE",
+      "title": "Idioteque",
+      "artists": [
+        "Radiohead"
+      ],
+      "isPlayable": true,
+      "playabilityReason": "PLAYABLE",
+      "checkedAt": "2026-12-02",
+      "source": "https://open.spotify.com/embed/track/7xqeIdLJSf3bgmZ7vUvHrE"
+    },
+    {
+      "id": "demo-059",
+      "catalogTitle": "Kong",
+      "catalogArtist": "Bonobo",
+      "spotifyId": "7Cg3F9ZsZ2TYUnlza49NYh",
+      "title": "Kong",
+      "artists": [
+        "Bonobo"
+      ],
+      "isPlayable": true,
+      "playabilityReason": "PLAYABLE",
+      "checkedAt": "2026-12-02",
+      "source": "https://open.spotify.com/embed/track/7Cg3F9ZsZ2TYUnlza49NYh"
+    },
+    {
+      "id": "demo-060",
+      "catalogTitle": "The Keeper",
+      "catalogArtist": "Bonobo",
+      "spotifyId": "5hmf3hRQMaDIWuZT1zX3ue",
+      "title": "The Keeper",
+      "artists": [
+        "Bonobo",
+        "Andreya Triana"
+      ],
+      "isPlayable": true,
+      "playabilityReason": "PLAYABLE",
+      "checkedAt": "2026-12-02",
+      "source": "https://open.spotify.com/embed/track/5hmf3hRQMaDIWuZT1zX3ue"
+    },
+    {
+      "id": "demo-061",
+      "catalogTitle": "Don’t Know Why",
+      "catalogArtist": "Norah Jones",
+      "spotifyId": "1zNXF2svmdlNxfS5XeNUgr",
+      "title": "Don't Know Why",
+      "artists": [
+        "Norah Jones"
+      ],
+      "isPlayable": true,
+      "playabilityReason": "PLAYABLE",
+      "checkedAt": "2026-12-02",
+      "source": "https://open.spotify.com/embed/track/1zNXF2svmdlNxfS5XeNUgr"
+    },
+    {
+      "id": "demo-062",
+      "catalogTitle": "Fast Car",
+      "catalogArtist": "Tracy Chapman",
+      "spotifyId": "2M9ro2krNb7nr7HSprkEgo",
+      "title": "Fast Car",
+      "artists": [
+        "Tracy Chapman"
+      ],
+      "isPlayable": true,
+      "playabilityReason": "PLAYABLE",
+      "checkedAt": "2026-12-02",
+      "source": "https://open.spotify.com/embed/track/2M9ro2krNb7nr7HSprkEgo"
+    },
+    {
+      "id": "demo-063",
+      "catalogTitle": "Heartbeats",
+      "catalogArtist": "José González",
+      "spotifyId": "5YqpHuXpFjDVZ7tY1ClFll",
+      "title": "Heartbeats",
+      "artists": [
+        "José González"
+      ],
+      "isPlayable": true,
+      "playabilityReason": "PLAYABLE",
+      "checkedAt": "2026-12-02",
+      "source": "https://open.spotify.com/embed/track/5YqpHuXpFjDVZ7tY1ClFll"
+    },
+    {
+      "id": "demo-064",
+      "catalogTitle": "Such Great Heights",
+      "catalogArtist": "The Postal Service",
+      "spotifyId": "75z2YLg5Lkqf6qL9XOY8tV",
+      "title": "Such Great Heights",
+      "artists": [
+        "The Postal Service"
+      ],
+      "isPlayable": true,
+      "playabilityReason": "PLAYABLE",
+      "checkedAt": "2026-12-02",
+      "source": "https://open.spotify.com/embed/track/75z2YLg5Lkqf6qL9XOY8tV"
+    },
+    {
+      "id": "demo-065",
+      "catalogTitle": "Prelude",
+      "catalogArtist": "Bonobo",
+      "spotifyId": "4cwDC2Yk2zqOp6NMX6v750",
+      "title": "Prelude",
+      "artists": [
+        "Bonobo"
+      ],
+      "isPlayable": true,
+      "playabilityReason": "PLAYABLE",
+      "checkedAt": "2026-12-02",
+      "source": "https://open.spotify.com/embed/track/4cwDC2Yk2zqOp6NMX6v750"
+    },
+    {
+      "id": "demo-066",
+      "catalogTitle": "Kiara",
+      "catalogArtist": "Bonobo",
+      "spotifyId": "7sqii6BhIDpJChYpU3WjwS",
+      "title": "Kiara",
+      "artists": [
+        "Bonobo"
+      ],
+      "isPlayable": true,
+      "playabilityReason": "PLAYABLE",
+      "checkedAt": "2026-12-02",
+      "source": "https://open.spotify.com/embed/track/7sqii6BhIDpJChYpU3WjwS"
+    },
+    {
+      "id": "demo-067",
+      "catalogTitle": "Eyesdown (featuring Andreya Triana)",
+      "catalogArtist": "Bonobo",
+      "spotifyId": "0XiHcuUEf1wmvmX1cOaVR9",
+      "title": "Eyesdown",
+      "artists": [
+        "Bonobo",
+        "Andreya Triana"
+      ],
+      "isPlayable": true,
+      "playabilityReason": "PLAYABLE",
+      "checkedAt": "2026-12-02",
+      "source": "https://open.spotify.com/embed/track/0XiHcuUEf1wmvmX1cOaVR9"
+    },
+    {
+      "id": "demo-068",
+      "catalogTitle": "El Toro",
+      "catalogArtist": "Bonobo",
+      "spotifyId": "6bwcWOibIUyOJQ2FgMbeIH",
+      "title": "El Toro",
+      "artists": [
+        "Bonobo"
+      ],
+      "isPlayable": true,
+      "playabilityReason": "PLAYABLE",
+      "checkedAt": "2026-12-02",
+      "source": "https://open.spotify.com/embed/track/6bwcWOibIUyOJQ2FgMbeIH"
+    },
+    {
+      "id": "demo-069",
+      "catalogTitle": "We Could Forever",
+      "catalogArtist": "Bonobo",
+      "spotifyId": "2y1cW84gbL4ghBD2HwcQ3x",
+      "title": "We Could Forever",
+      "artists": [
+        "Bonobo"
+      ],
+      "isPlayable": true,
+      "playabilityReason": "PLAYABLE",
+      "checkedAt": "2026-12-02",
+      "source": "https://open.spotify.com/embed/track/2y1cW84gbL4ghBD2HwcQ3x"
+    },
+    {
+      "id": "demo-070",
+      "catalogTitle": "1009",
+      "catalogArtist": "Bonobo",
+      "spotifyId": "3VHybOuCYoDcDfvg0b6qc1",
+      "title": "1009",
+      "artists": [
+        "Bonobo"
+      ],
+      "isPlayable": true,
+      "playabilityReason": "PLAYABLE",
+      "checkedAt": "2026-12-02",
+      "source": "https://open.spotify.com/embed/track/3VHybOuCYoDcDfvg0b6qc1"
+    },
+    {
+      "id": "demo-071",
+      "catalogTitle": "Animals",
+      "catalogArtist": "Bonobo",
+      "spotifyId": "1SBJ9LUxkalUVk6VmFRlma",
+      "title": "Animals",
+      "artists": [
+        "Bonobo"
+      ],
+      "isPlayable": true,
+      "playabilityReason": "PLAYABLE",
+      "checkedAt": "2026-12-02",
+      "source": "https://open.spotify.com/embed/track/1SBJ9LUxkalUVk6VmFRlma"
+    },
+    {
+      "id": "demo-072",
+      "catalogTitle": "Black Sands",
+      "catalogArtist": "Bonobo",
+      "spotifyId": "6uoM7KHsyJsHZqBQHKjQbc",
+      "title": "Black Sands",
+      "artists": [
+        "Bonobo"
+      ],
+      "isPlayable": true,
+      "playabilityReason": "PLAYABLE",
+      "checkedAt": "2026-12-02",
+      "source": "https://open.spotify.com/embed/track/6uoM7KHsyJsHZqBQHKjQbc"
+    },
+    {
+      "id": "demo-073",
+      "catalogTitle": "Futile Devices",
+      "catalogArtist": "Sufjan Stevens",
+      "spotifyId": "43eUBQYdnunG76t9oPPZ9o",
+      "title": "Futile Devices",
+      "artists": [
+        "Sufjan Stevens"
+      ],
+      "isPlayable": true,
+      "playabilityReason": "PLAYABLE",
+      "checkedAt": "2026-12-02",
+      "source": "https://open.spotify.com/embed/track/43eUBQYdnunG76t9oPPZ9o"
+    },
+    {
+      "id": "demo-074",
+      "catalogTitle": "Too Much",
+      "catalogArtist": "Sufjan Stevens",
+      "spotifyId": "4fvadXHToWe1W6skVXm6hk",
+      "title": "Too Much",
+      "artists": [
+        "Sufjan Stevens"
+      ],
+      "isPlayable": true,
+      "playabilityReason": "PLAYABLE",
+      "checkedAt": "2026-12-02",
+      "source": "https://open.spotify.com/embed/track/4fvadXHToWe1W6skVXm6hk"
+    },
+    {
+      "id": "demo-075",
+      "catalogTitle": "Age of Adz",
+      "catalogArtist": "Sufjan Stevens",
+      "spotifyId": "5Rx6P0DZPgjr23OSrXCGFc",
+      "title": "Age of Adz",
+      "artists": [
+        "Sufjan Stevens"
+      ],
+      "isPlayable": true,
+      "playabilityReason": "PLAYABLE",
+      "checkedAt": "2026-12-02",
+      "source": "https://open.spotify.com/embed/track/5Rx6P0DZPgjr23OSrXCGFc"
+    },
+    {
+      "id": "demo-076",
+      "catalogTitle": "I Walked",
+      "catalogArtist": "Sufjan Stevens",
+      "spotifyId": "4rK29Cjn4lmG7pGyY4c0hl",
+      "title": "I Walked",
+      "artists": [
+        "Sufjan Stevens"
+      ],
+      "isPlayable": true,
+      "playabilityReason": "PLAYABLE",
+      "checkedAt": "2026-12-02",
+      "source": "https://open.spotify.com/embed/track/4rK29Cjn4lmG7pGyY4c0hl"
+    },
+    {
+      "id": "demo-077",
+      "catalogTitle": "Now That I'm Older",
+      "catalogArtist": "Sufjan Stevens",
+      "spotifyId": "6XPZK1lnFiiaaC9m1oQFQ0",
+      "title": "Now That I'm Older",
+      "artists": [
+        "Sufjan Stevens"
+      ],
+      "isPlayable": true,
+      "playabilityReason": "PLAYABLE",
+      "checkedAt": "2026-12-02",
+      "source": "https://open.spotify.com/embed/track/6XPZK1lnFiiaaC9m1oQFQ0"
+    },
+    {
+      "id": "demo-078",
+      "catalogTitle": "Vesuvius",
+      "catalogArtist": "Sufjan Stevens",
+      "spotifyId": "1B1q9qmX6dQYr7xMJsqGUD",
+      "title": "Vesuvius",
+      "artists": [
+        "Sufjan Stevens"
+      ],
+      "isPlayable": true,
+      "playabilityReason": "PLAYABLE",
+      "checkedAt": "2026-12-02",
+      "source": "https://open.spotify.com/embed/track/1B1q9qmX6dQYr7xMJsqGUD"
+    },
+    {
+      "id": "demo-079",
+      "catalogTitle": "I Want To Be Well",
+      "catalogArtist": "Sufjan Stevens",
+      "spotifyId": "4UU0RzbfuUqDAJQvvZvu3D",
+      "title": "I Want To Be Well",
+      "artists": [
+        "Sufjan Stevens"
+      ],
+      "isPlayable": true,
+      "playabilityReason": "PLAYABLE",
+      "checkedAt": "2026-12-02",
+      "source": "https://open.spotify.com/embed/track/4UU0RzbfuUqDAJQvvZvu3D"
+    },
+    {
+      "id": "demo-080",
+      "catalogTitle": "Impossible Soul",
+      "catalogArtist": "Sufjan Stevens",
+      "spotifyId": "4jB7PxqN4qyKIOf1tLZRWi",
+      "title": "Impossible Soul",
+      "artists": [
+        "Sufjan Stevens"
+      ],
+      "isPlayable": true,
+      "playabilityReason": "PLAYABLE",
+      "checkedAt": "2026-12-02",
+      "source": "https://open.spotify.com/embed/track/4jB7PxqN4qyKIOf1tLZRWi"
+    },
+    {
+      "id": "demo-081",
+      "catalogTitle": "Clock Catcher",
+      "catalogArtist": "Flying Lotus",
+      "spotifyId": "2t4GMkKH5mNdVTsrbkyCRq",
+      "title": "Clock Catcher",
+      "artists": [
+        "Flying Lotus"
+      ],
+      "isPlayable": true,
+      "playabilityReason": "PLAYABLE",
+      "checkedAt": "2026-12-02",
+      "source": "https://open.spotify.com/embed/track/2t4GMkKH5mNdVTsrbkyCRq"
+    },
+    {
+      "id": "demo-082",
+      "catalogTitle": "Pickled!",
+      "catalogArtist": "Flying Lotus",
+      "spotifyId": "4mk5Tk1LSDKBzwB4pIYOSa",
+      "title": "Pickled!",
+      "artists": [
+        "Flying Lotus"
+      ],
+      "isPlayable": true,
+      "playabilityReason": "PLAYABLE",
+      "checkedAt": "2026-12-02",
+      "source": "https://open.spotify.com/embed/track/4mk5Tk1LSDKBzwB4pIYOSa"
+    },
+    {
+      "id": "demo-083",
+      "catalogTitle": "Nose Art",
+      "catalogArtist": "Flying Lotus",
+      "spotifyId": "6HIwZL7r4PilAp0U3eQlwW",
+      "title": "Nose Art",
+      "artists": [
+        "Flying Lotus"
+      ],
+      "isPlayable": true,
+      "playabilityReason": "PLAYABLE",
+      "checkedAt": "2026-12-02",
+      "source": "https://open.spotify.com/embed/track/6HIwZL7r4PilAp0U3eQlwW"
+    },
+    {
+      "id": "demo-084",
+      "catalogTitle": "Intro//A Cosmic Drama",
+      "catalogArtist": "Flying Lotus",
+      "spotifyId": "61z0V2sucJ90PkegVA0up3",
+      "title": "Intro//A Cosmic Drama",
+      "artists": [
+        "Flying Lotus"
+      ],
+      "isPlayable": true,
+      "playabilityReason": "PLAYABLE",
+      "checkedAt": "2026-12-02",
+      "source": "https://open.spotify.com/embed/track/61z0V2sucJ90PkegVA0up3"
+    },
+    {
+      "id": "demo-085",
+      "catalogTitle": "Zodiac Shit",
+      "catalogArtist": "Flying Lotus",
+      "spotifyId": "3v65IsDl6LDOHDu9bU4ZOn",
+      "title": "Zodiac Shit",
+      "artists": [
+        "Flying Lotus"
+      ],
+      "isPlayable": true,
+      "playabilityReason": "PLAYABLE",
+      "checkedAt": "2026-12-02",
+      "source": "https://open.spotify.com/embed/track/3v65IsDl6LDOHDu9bU4ZOn"
+    },
+    {
+      "id": "demo-086",
+      "catalogTitle": "Computer Face//Pure Being",
+      "catalogArtist": "Flying Lotus",
+      "spotifyId": "0KEJW6Qn4LTjSrR2U4KUhg",
+      "title": "Computer Face//Pure Being",
+      "artists": [
+        "Flying Lotus"
+      ],
+      "isPlayable": true,
+      "playabilityReason": "PLAYABLE",
+      "checkedAt": "2026-12-02",
+      "source": "https://open.spotify.com/embed/track/0KEJW6Qn4LTjSrR2U4KUhg"
+    },
+    {
+      "id": "demo-087",
+      "catalogTitle": "Arkestry",
+      "catalogArtist": "Flying Lotus",
+      "spotifyId": "13AO8saKrUQyzsnI8bnAKe",
+      "title": "Arkestry",
+      "artists": [
+        "Flying Lotus"
+      ],
+      "isPlayable": true,
+      "playabilityReason": "PLAYABLE",
+      "checkedAt": "2026-12-02",
+      "source": "https://open.spotify.com/embed/track/13AO8saKrUQyzsnI8bnAKe"
+    },
+    {
+      "id": "demo-088",
+      "catalogTitle": "Do The Astral Plane",
+      "catalogArtist": "Flying Lotus",
+      "spotifyId": "1TtSn2KTXMZh6iOJJ74cUv",
+      "title": "Do The Astral Plane",
+      "artists": [
+        "Flying Lotus"
+      ],
+      "isPlayable": true,
+      "playabilityReason": "PLAYABLE",
+      "checkedAt": "2026-12-02",
+      "source": "https://open.spotify.com/embed/track/1TtSn2KTXMZh6iOJJ74cUv"
+    },
+    {
+      "id": "demo-089",
+      "catalogTitle": "Hours",
+      "catalogArtist": "Tycho",
+      "spotifyId": "60cdK07Fkyj2Ss2Zj3pw9I",
+      "title": "Hours",
+      "artists": [
+        "Tycho"
+      ],
+      "isPlayable": true,
+      "playabilityReason": "PLAYABLE",
+      "checkedAt": "2026-12-02",
+      "source": "https://open.spotify.com/embed/track/60cdK07Fkyj2Ss2Zj3pw9I"
+    },
+    {
+      "id": "demo-090",
+      "catalogTitle": "Daydream",
+      "catalogArtist": "Tycho",
+      "spotifyId": "0uHvY3WyqU14QGJyM9JFed",
+      "title": "Daydream",
+      "artists": [
+        "Tycho"
+      ],
+      "isPlayable": true,
+      "playabilityReason": "PLAYABLE",
+      "checkedAt": "2026-12-02",
+      "source": "https://open.spotify.com/embed/track/0uHvY3WyqU14QGJyM9JFed"
+    },
+    {
+      "id": "demo-091",
+      "catalogTitle": "Dive",
+      "catalogArtist": "Tycho",
+      "spotifyId": "4Cy6hgJGkLsOD1S8x4ysFF",
+      "title": "Dive",
+      "artists": [
+        "Tycho"
+      ],
+      "isPlayable": true,
+      "playabilityReason": "PLAYABLE",
+      "checkedAt": "2026-12-02",
+      "source": "https://open.spotify.com/embed/track/4Cy6hgJGkLsOD1S8x4ysFF"
+    },
+    {
+      "id": "demo-092",
+      "catalogTitle": "Coastal Brake",
+      "catalogArtist": "Tycho",
+      "spotifyId": "20HjHq7TyFoLYVMHKZ3t1n",
+      "title": "Coastal Brake",
+      "artists": [
+        "Tycho"
+      ],
+      "isPlayable": true,
+      "playabilityReason": "PLAYABLE",
+      "checkedAt": "2026-12-02",
+      "source": "https://open.spotify.com/embed/track/20HjHq7TyFoLYVMHKZ3t1n"
+    },
+    {
+      "id": "demo-093",
+      "catalogTitle": "Ascension",
+      "catalogArtist": "Tycho",
+      "spotifyId": "2A4HTbcbi9rQfsFK5rl1sD",
+      "title": "Ascension",
+      "artists": [
+        "Tycho"
+      ],
+      "isPlayable": true,
+      "playabilityReason": "PLAYABLE",
+      "checkedAt": "2026-12-02",
+      "source": "https://open.spotify.com/embed/track/2A4HTbcbi9rQfsFK5rl1sD"
+    },
+    {
+      "id": "demo-094",
+      "catalogTitle": "Melanine",
+      "catalogArtist": "Tycho",
+      "spotifyId": "5uTnqjoCiHCZJ3TmQpOhpH",
+      "title": "Melanine",
+      "artists": [
+        "Tycho"
+      ],
+      "isPlayable": true,
+      "playabilityReason": "PLAYABLE",
+      "checkedAt": "2026-12-02",
+      "source": "https://open.spotify.com/embed/track/5uTnqjoCiHCZJ3TmQpOhpH"
+    },
+    {
+      "id": "demo-095",
+      "catalogTitle": "Adrift",
+      "catalogArtist": "Tycho",
+      "spotifyId": "7opMWHCIy233rumjRqRfo7",
+      "title": "Adrift",
+      "artists": [
+        "Tycho"
+      ],
+      "isPlayable": true,
+      "playabilityReason": "PLAYABLE",
+      "checkedAt": "2026-12-02",
+      "source": "https://open.spotify.com/embed/track/7opMWHCIy233rumjRqRfo7"
+    },
+    {
+      "id": "demo-096",
+      "catalogTitle": "Elegy",
+      "catalogArtist": "Tycho",
+      "spotifyId": "2mJzNml0Wez5i9j8P0b5oh",
+      "title": "Elegy",
+      "artists": [
+        "Tycho"
+      ],
+      "isPlayable": true,
+      "playabilityReason": "PLAYABLE",
+      "checkedAt": "2026-12-02",
+      "source": "https://open.spotify.com/embed/track/2mJzNml0Wez5i9j8P0b5oh"
+    },
+    {
+      "id": "demo-097",
+      "catalogTitle": "First Class",
+      "catalogArtist": "Khruangbin",
+      "spotifyId": "7JbBwnIVC92yt9eXjQi1lZ",
+      "title": "First Class",
+      "artists": [
+        "Khruangbin"
+      ],
+      "isPlayable": true,
+      "playabilityReason": "PLAYABLE",
+      "checkedAt": "2026-12-02",
+      "source": "https://open.spotify.com/embed/track/7JbBwnIVC92yt9eXjQi1lZ"
+    },
+    {
+      "id": "demo-098",
+      "catalogTitle": "Time (You and I)",
+      "catalogArtist": "Khruangbin",
+      "spotifyId": "0S3BtG3i5tkQmehJhIhHF3",
+      "title": "Time (You and I)",
+      "artists": [
+        "Khruangbin"
+      ],
+      "isPlayable": true,
+      "playabilityReason": "PLAYABLE",
+      "checkedAt": "2026-12-02",
+      "source": "https://open.spotify.com/embed/track/0S3BtG3i5tkQmehJhIhHF3"
+    },
+    {
+      "id": "demo-099",
+      "catalogTitle": "Connaissais de Face",
+      "catalogArtist": "Khruangbin",
+      "spotifyId": "0ibpvxLcFccvQJd0SjdUvW",
+      "title": "Connaissais de Face",
+      "artists": [
+        "Khruangbin"
+      ],
+      "isPlayable": true,
+      "playabilityReason": "PLAYABLE",
+      "checkedAt": "2026-12-02",
+      "source": "https://open.spotify.com/embed/track/0ibpvxLcFccvQJd0SjdUvW"
+    },
+    {
+      "id": "demo-100",
+      "catalogTitle": "Father Bird, Mother Bird",
+      "catalogArtist": "Khruangbin",
+      "spotifyId": "5AaqYl3nQu2ktZbXOIRGXp",
+      "title": "Father Bird, Mother Bird",
+      "artists": [
+        "Khruangbin"
+      ],
+      "isPlayable": true,
+      "playabilityReason": "PLAYABLE",
+      "checkedAt": "2026-12-02",
+      "source": "https://open.spotify.com/embed/track/5AaqYl3nQu2ktZbXOIRGXp"
+    },
+    {
+      "id": "demo-101",
+      "catalogTitle": "If There Is No Question",
+      "catalogArtist": "Khruangbin",
+      "spotifyId": "5o8OjYt9DuyL8GAaCIgzZ5",
+      "title": "If There is No Question",
+      "artists": [
+        "Khruangbin"
+      ],
+      "isPlayable": true,
+      "playabilityReason": "PLAYABLE",
+      "checkedAt": "2026-12-02",
+      "source": "https://open.spotify.com/embed/track/5o8OjYt9DuyL8GAaCIgzZ5"
+    },
+    {
+      "id": "demo-102",
+      "catalogTitle": "Pelota",
+      "catalogArtist": "Khruangbin",
+      "spotifyId": "6FNdzxV9g4NaINrejBTPUi",
+      "title": "Pelota",
+      "artists": [
+        "Khruangbin"
+      ],
+      "isPlayable": true,
+      "playabilityReason": "PLAYABLE",
+      "checkedAt": "2026-12-02",
+      "source": "https://open.spotify.com/embed/track/6FNdzxV9g4NaINrejBTPUi"
+    },
+    {
+      "id": "demo-103",
+      "catalogTitle": "Dearest Alfred",
+      "catalogArtist": "Khruangbin",
+      "spotifyId": "1g8I4x4Hl8LEvTMlOmTkiS",
+      "title": "Dearest Alfred",
+      "artists": [
+        "Khruangbin"
+      ],
+      "isPlayable": true,
+      "playabilityReason": "PLAYABLE",
+      "checkedAt": "2026-12-02",
+      "source": "https://open.spotify.com/embed/track/1g8I4x4Hl8LEvTMlOmTkiS"
+    },
+    {
+      "id": "demo-104",
+      "catalogTitle": "Shida",
+      "catalogArtist": "Khruangbin",
+      "spotifyId": "4dqaY6UynbiblKm3GSjtwg",
+      "title": "Shida",
+      "artists": [
+        "Khruangbin"
+      ],
+      "isPlayable": true,
+      "playabilityReason": "PLAYABLE",
+      "checkedAt": "2026-12-02",
+      "source": "https://open.spotify.com/embed/track/4dqaY6UynbiblKm3GSjtwg"
+    }
+  ]
+}

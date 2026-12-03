@@ -1,0 +1,7 @@
+PASS D01: all 45 genre pairs submitted through visible controls; every result supports both selected weights. Three different real crossover pairs return candidates; sparse Classical/Hip-hop stays empty.
+PASS D02: proportions, duplicate-genre swapping and presets work; a center-map selection offers the pair chooser and moves keyboard focus to it.
+PASS D03: the pair form submits with Enter and remains keyboard accessible.
+PASS D04: legacy Badu annotation updates, personal styles and manually edited weights survive, retired Tycho stays playable, and adding a discovery persists all four songs.
+PASS D05: 390px form and dropdowns fit without horizontal overflow; mobile recommendations open the drawer and pair-choice action returns to the controls.
+PASS D06: an imported Spotify recording with different display punctuation is excluded from discoveries, has no duplicate Add action, and stays a single saved entry.
+Disposable browser at 4174. Spotify iframes blocked; no account/full playback or musical listening evaluated.

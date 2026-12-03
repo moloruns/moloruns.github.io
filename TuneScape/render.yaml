@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: tunescape-api
+    runtime: node
+    plan: free
+    rootDir: TuneScape
+    buildCommand: npm test
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_VERSION
+        value: 22
+      - key: FRONTEND_ORIGIN
+        sync: false
+      - key: SPOTIFY_CLIENT_ID
+        sync: false

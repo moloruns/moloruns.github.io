@@ -1,0 +1,7 @@
+stats.fm source evaluation — December 2, 2026
+24 supplied imported songs; artist/title CSV only, no Spotify IDs or durations.
+46 public requests; no login/API key or Spotify credentials.
+{"unsupported-tags":4,"artist-estimate-candidate":14,"no-text-match":6}
+10 artist-estimate candidates concern songs not mapped by the earlier Apple audit.
+These are text-match candidate counts, not verified coverage of the user's imported artist IDs or recording-level genres. Production uses the artist-by-Spotify-ID endpoint, separately verified live.
+Full per-song evidence remains in Git-ignored .local/statsfm-coverage.json.

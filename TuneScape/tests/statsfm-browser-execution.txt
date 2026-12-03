@@ -1,0 +1,5 @@
+PASS SF01: real public stats.fm ID lookup through local backend produces a labeled Hip-hop/Soul artist estimate for a seeded Last Time entry; map, details, and existing tags verified.
+PASS SF02: source evidence and map placement persist after reload.
+PASS SF03: simulated stats.fm outage falls through to Apple fixture; failure remains visible and saved result is correctly attributed.
+PASS SF04: Stop discards a late simulated stats.fm result and restores lookup controls.
+SF01 uses live public artist metadata with known public Spotify IDs. The collection and recording ID are isolated fixtures; no Spotify credentials or actual user browser data were accessed. SF03–SF04 use intercepted fixture responses. Full real imported-playlist coverage remains unverified.

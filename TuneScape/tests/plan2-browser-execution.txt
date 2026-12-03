@@ -1,0 +1,6 @@
+PASS P01: Spotify-only connection and local-copy guidance; first-use import action opens the dialog; no Apple Music readiness prompt.
+PASS P02: clear-search recovery restores focus; trying demo songs is additive and deduplicated, preserves personal styles, exposes provisional/composition labels, and new discoveries survive reload.
+PASS P03: no-match blend action restores discovery; missing map positions are explained; simulated metadata outages preserve songs and personal annotations and restore retry controls.
+PASS P04: stopping a delayed lookup discards late results without losing annotations; CSV and song-tag exports include the saved fixture.
+PASS P05: mobile first-use controls and import dialog fit without horizontal overflow; worksheet is served; no uncaught exceptions.
+Isolated browser and fixture responses. No real Spotify authorization/import or human listening performed.

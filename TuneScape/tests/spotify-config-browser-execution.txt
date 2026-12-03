@@ -1,0 +1,3 @@
+PASS: Real local backend has an empty client ID; frontend still reports Spotify configured.
+PASS: Import > Connect Spotify starts authorization with the frontend client ID, expected redirect, state and S256 PKCE.
+Authorization intercepted locally before contacting Spotify. No login, consent, token exchange or playlist import was performed.
