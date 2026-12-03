@@ -44,7 +44,9 @@ The same Node web service can host both the frontend and the metadata backend. T
 
 If using a Blueprint instead, select `TuneScape/render.yaml` as the Blueprint path. Its build runs the tests and it no longer asks for Apple Music keys. Supply the two prompted environment values using the chosen public frontend origin and Spotify client ID.
 
-To keep GitHub Pages as the frontend instead, use `FRONTEND_ORIGIN=https://moloruns.github.io` on Render and set `config.js`’s `backendUrl` to the actual Render URL. Register `https://moloruns.github.io/TuneScape/` in Spotify. The CORS origin has no `/TuneScape/` path.
+To use GitHub Pages as the frontend, set `FRONTEND_ORIGIN=https://moloruns.github.io` in the Render service's Environment settings and save/redeploy. The CORS origin has no `/TuneScape/` path or trailing slash. `config.js` now selects `https://moloruns-github-io.onrender.com` when opened on `moloruns.github.io`; local and Render-hosted previews continue using their own server. Commit and push this configuration so GitHub Pages receives it. Register `https://moloruns.github.io/TuneScape/` in Spotify.
+
+If Pages imports songs without scanning genres, check both settings above: an empty backend URL skips the extra sources, while a missing `FRONTEND_ORIGIN` makes the backend omit the CORS header browsers require. After both deployments finish, hard-refresh Pages and choose **My playlist → Find missing tags**. Existing songs can be retried without reimporting. A successful health check outside a browser alone does not prove cross-origin access is configured.
 
 No Render connector is available in this session and no deployment has been performed. [Render web-service setup](https://render.com/docs/web-services) and [Blueprint configuration](https://render.com/docs/blueprint-spec) were checked December 2, 2026.
 
