@@ -235,6 +235,7 @@ function renderRecommendations() {
 }
 function renderPlaylist() {
   $('#playlist-count').textContent = playlist.length;
+  $('#clear-playlist').disabled = !playlist.length;
   const query = $('#playlist-search').value.toLowerCase();
   const filtered = playlist.filter(t => matchesStyleFilter(t) && `${t.title} ${t.artist}`.toLowerCase().includes(query));
   $('#playlist-list').innerHTML = filtered.length ? filtered.map((track, i) => `<article class="song-card">${songHeader(track, i)}<p class="song-reason">${escapeHTML(topGenres(normalizeGenres(track.genres)).map(g => g.label).join(' · ') || (track.catalogEvidence?.status === 'unsupported' ? `${track.catalogEvidence.tags.join(' · ')} · outside map` : 'Genre data unavailable'))}${track.provenance?.kind === 'artist-estimate' ? '<br><span class="subtle">Spotify artist estimate</span>' : track.provenance?.kind === 'statsfm-artist-estimate' ? '<br><span class="subtle">stats.fm artist estimate</span>' : track.provenance?.kind === 'catalog-estimate' ? '<br><span class="subtle">Apple catalog estimate</span>' : ''}</p>${styleChips(track)}<button class="edit-styles" data-edit-styles="${escapeHTML(track.id)}">Edit song styles</button><div class="song-actions">${listeningLinks(track)}<button class="remove-song" data-remove="${escapeHTML(track.id)}" aria-label="Remove ${escapeHTML(track.title)}">Remove</button></div></article>`).join('') : `<p class="empty">${playlist.length ? 'No songs match this search and style combination. Clear search and styles above to see your collection.' : 'Your collection starts here. Explore the map and add a discovery.'}</p>`;
@@ -617,6 +618,16 @@ new ResizeObserver(() => renderMap()).observe(svg);
 $('#explore-location').onclick = () => chooseLocation({ x: Number($('#location-x').value) / 100, y: Number($('#location-y').value) / 100 });
 $('#random-place').onclick = () => { const candidates = catalog.filter(t => !playlist.some(p => sameRecording(p, t))); const track = candidates[Math.floor(Math.random() * candidates.length)]; if (track) { setMode('landscape'); chooseLocation(positionOf(track)); } else announce('All demo songs are already in your playlist.'); };
 $('#export-playlist').onclick = () => download(exportCSV(playlist), 'text/csv;charset=utf-8', 'tunescape-playlist.csv');
+$('#clear-playlist').onclick = () => {
+  if (!playlist.length || !window.confirm(`Clear all ${playlist.length} songs and their saved tags from your TuneScape playlist in this browser? This cannot be undone. Your Spotify playlists will not change.`)) return;
+  // Discard pending import responses and stop enrichment before clearing.
+  ++providerRequest; providerImporting = 0; genreJob?.abort();
+  playlist = []; selectedId = null; selectedStyles = []; editingStyleId = null;
+  $('#playlist-search').value = '';
+  announce('Your TuneScape playlist is cleared.');
+  persist(); render(); updateImportButtons();
+  $('#playlist-search').focus();
+};
 $('#export-ratings').onclick = () => download(JSON.stringify({ version: 1, ratings }, null, 2), 'application/json', 'tunescape-fit-ratings.json');
 $('#load-sample').onclick = () => { for (const track of samplePlaylist) if (!playlist.some(t => sameRecording(t, track))) playlist.push(track); persist(); render(); announce('Sample songs added to your collection.'); };
 $('#start-sample').onclick = () => {

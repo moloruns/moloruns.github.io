@@ -330,3 +330,9 @@ Case inventory and evidence:
 Render preparation: Node serves both frontend and backend, listens on Render's PORT/0.0.0.0, and has health/config routes. `render.yaml` runs `npm test`, uses the free plan and no longer requests deferred MusicKit credentials. SETUP.md documents exact environment/redirect steps. App files are still untracked in the local Git checkout; neither commit/push nor Render deployment is claimed. Deployed Spotify import and production listening remain unverified.
 
 Final producer execution for this revision: 72 Node cases and six pair browser cases pass. The catalog now attaches its checked Spotify recording IDs for matching, not just playback. Guarded legacy lookup supplies identity without rewriting saved objects; different known recording IDs preserve alternative performances. The audit reports zero entries without exact identity, zero structural findings and zero duplicate candidates. Earlier counts above describe historical revisions.
+
+### Clear playlist
+
+The collection export controls include Clear playlist. Native confirmation states the full song count, removal of saved tags, and that Spotify playlists are unchanged. Cancellation preserves data. Confirmation invalidates pending provider imports, aborts genre lookup, clears selection/search/style filters, and saves an empty array rather than removing storage (so reload does not restore samples). The button is disabled for an empty collection. Storage failure retains the existing persistence warning.
+
+Disposable Chrome execution verified native cancel/confirm, clearing all 12 entries despite an active search filter, zero count and disabled button, empty persistence after reload, sample re-addition, and no browser exceptions. The check used an isolated profile and local server; no user playlist or deployed service was modified.
